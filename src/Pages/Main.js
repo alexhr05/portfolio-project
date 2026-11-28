@@ -60,18 +60,18 @@ function Main() {
       title: "Frontend Development",
       icon: <DesktopWindowsOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
       skills: [
-        { name: "React & Next.js", level: 86 },
-        { name: "TypeScript", level: 78 },
-        { name: "Tailwind CSS", level: 91 },
+        { name: "React & Next.js", level: 78 },
+        { name: "JavaScript and TypeScript", level: 86 },
+        { name: "HTML", level: 91 },
       ],
     },
     {
       title: "Backend Development",
       icon: <DnsOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
       skills: [
-        { name: "Node.js", level: 82 },
-        { name: "Python / FastAPI", level: 76 },
-        { name: "GraphQL", level: 69 },
+        { name: "Java", level: 67 },
+        { name: "Python", level: 76 },
+        { name: "C++", level: 85 },
       ],
     },
     {

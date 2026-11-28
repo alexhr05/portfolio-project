@@ -1,20 +1,19 @@
 import React from "react";
-import RestaruantManagementSystemManagerOverview from "../Images/RestaruantManagementSystemManagerOverview.png";
-import RestaruantManagementSystemWaiterOverview from "../Images/RestaruantManagementSystemWaiterOverview.png";
-import RestaruantManagementSystemLogo from "../Images/RestaruantManagementSystemWelcomeTitle.png";
+import CinemaManagementSystemAdminPanel from "../Images/CinemaManagementSystemAdminPanel.png";
+import CinemaManagementSystemDefaultUserCommands from "../Images/CinemaManagementSystemDefaultUserCommands.png";
+import CinemaManagementSystemLogo from "../Images/CinemaManagementSystemWelcomeTitle.png";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
 
 function CinemaManagementSystemPage() {
   return (
     <ProjectDetailsLayout
       title="Cinema Management System"
-      dateRange="December 2024 - January 2025"
-      duration="about 2-3 weeks"
-      heroImage={RestaruantManagementSystemLogo}
+      heroImage={CinemaManagementSystemLogo}
       heroImageOrientation="portrait"
       sourceCodeUrl="https://github.com/alexhr05/cinema-management-system"
       overview={[
-        "The Cinema Management System is a C++ command-line application that helps cinema staff manage showtimes, tickets, and inventory through separate manager and staff workflows. Staff can view showtimes, sell or cancel tickets, and review past transactions, while managers can update showtime schedules and stock, review daily profits, and generate reports.",
+        "The Cinema Management System is a C++ command-line application for managing a cinema's movies, sessions, halls, and ticket activity. It provides separate command menus for administrators and regular users, so each role has access to the tasks it needs.",
+        "Administrators can add, update, and remove movies, create sessions, manage halls, and review user histories and tickets. Users can browse movies, buy tickets, and view their watched-movie history. Movie records include details such as type, title, rating, duration, production year, and genre.",
       ]}
       technologies={[
         { name: "C++", category: "Programming language" },
@@ -22,34 +21,34 @@ function CinemaManagementSystemPage() {
       ]}
       features={[
         {
-          title: "Role-specific menus",
+          title: "Separate administrator and user commands",
           description:
-            "Separate waiter and manager options provide access to the tasks for each role.",
+            "Role-based command menus provide different options for administrators and regular users.",
         },
         {
-          title: "Order processing",
+          title: "Movie catalog management",
           description:
-            "Waiters can place orders, cancel them, and review previous orders.",
+            "Administrators can add, update, and remove movies, including details such as title, rating, duration, year, and genre.",
         },
         {
-          title: "Menu and inventory management",
+          title: "Session and hall management",
           description:
-            "Managers can add or remove menu products and update the restaurant's stock.",
+            "Create cinema sessions, open or close halls, and view the available halls and movies.",
         },
         {
-          title: "Daily summaries and reporting",
+          title: "Tickets and viewing history",
           description:
-            "Review daily profits, order summaries, and a report for the day.",
+            "Users can buy tickets and view their history, while administrators can look up user histories and tickets.",
         },
       ]}
       screenshots={[
         {
-          image: RestaruantManagementSystemManagerOverview,
-          caption: "Manager command-line menu and management options",
+          image: CinemaManagementSystemAdminPanel,
+          caption: "Administrator commands and movie management",
         },
         {
-          image: RestaruantManagementSystemWaiterOverview,
-          caption: "Waiter command-line menu and order options",
+          image: CinemaManagementSystemDefaultUserCommands,
+          caption: "Regular user commands and viewing history",
         },
       ]}
     />

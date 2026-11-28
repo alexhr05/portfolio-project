@@ -22,24 +22,26 @@ import MultiplayerCarGame from "../Images/multiplayerCarGame.PNG";
 import AwesomeCarGame from "../Images/AwesomeCarGame.PNG";
 import BankSAAS from "../Images/BankSAASLoginPage.PNG";
 import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.png";
+import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.png";
 import Menu from "./Menu.js";
 import { Link } from "react-router-dom";
 
 function Projects() {
   const items = [
-    {
-      imagePath: AIModelMaker,
-      title: "AI Model Maker",
-      text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
-      url: "aimodelmaker",
-      tags: ["AI", "Data processing", "React", "Python"]
-    },
+   
     {
       imagePath: PersonalInformationAppPic,
       title: "Personal Information App",
       text: "Users can save the login credentials for websites they use in the app. They can edit the details at any time, but must enter the information into the app themselves.",
       url: "personalinformationapp",
       tags: ["Credentials", "Mobile app", "Java"],
+    },
+     {
+      imagePath: AIModelMaker,
+      title: "AI Model Maker",
+      text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
+      url: "aimodelmaker",
+      tags: ["AI", "Data processing", "React", "Python"]
     },
     {
       imagePath: BlindHelper,
@@ -105,7 +107,7 @@ function Projects() {
       tags: ["C++"],
     },
     {
-      imagePath: "CinemaManagementSystem",
+      imagePath: CinemaManagementSystem,
       title: "Cinema Management System",
       text: "This cinema management system handles theaters, films, and tickets, and supports different user types with different privileges.",
       url: "cinemamanagementsystem",
@@ -262,6 +264,27 @@ function Projects() {
             onChange={(_, newPage) => setCurrentPage(newPage)}
           />
         </Box>
+      </Box>
+      <Box
+        component="footer"
+        sx={{
+          width: "100%",
+          minHeight: 96,
+          boxSizing: "border-box",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          textAlign: "center",
+          px: 2,
+          py: 5,
+          mt: 5,
+          color: "rgb(148, 163, 184)",
+          backgroundColor: "rgb(17, 24, 39)",
+        }}
+      >
+        <Typography sx={{ fontSize: { xs: 12, sm: 14 }, lineHeight: 1.6 }}>
+          © {new Date().getFullYear()} Alex Hristov. All rights reserved.
+        </Typography>
       </Box>
     </Box>
   );
