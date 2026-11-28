@@ -21,7 +21,7 @@ import PlaneShooterGame from "../Images/planeShooterGameMiddlePart.png";
 import MultiplayerCarGame from "../Images/multiplayerCarGame.PNG";
 import AwesomeCarGame from "../Images/AwesomeCarGame.PNG";
 import BankSAAS from "../Images/BankSAASLoginPage.PNG";
-
+import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.png";
 import Menu from "./Menu.js";
 import { Link } from "react-router-dom";
 
@@ -98,7 +98,7 @@ function Projects() {
       tags: ["JavaScript", "HTML", "CSS", "Platform game"],
     },
     {
-      imagePath: "RestaurantManagementSystem",
+      imagePath: RestaurantManagementSystem,
       title: "Restaurant Management System",
       text: "This restaurant management system is designed to be effective and easy to use. Depending on their role, users can manage inventory, the menu, orders, and revenue.",
       url: "restaurantmanagementsystem",
