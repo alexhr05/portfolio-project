@@ -11,6 +11,7 @@ import PlaneShooterGamePage from "./Pages/PlaneShooterGamePage";
 import AwesomeCarGamePage from "./Pages/AwesomeCarGamePage";
 import BankSAASPage from "./Pages/BankSAASPage";
 import RestaruantManagementSystemPage from "./Pages/RestaruantManagementSystemPage";
+import CinemaManagementSystemPage from "./Pages/CinemaManagementSystemPage";
 
 const routes = [
   {
@@ -69,9 +70,13 @@ const routes = [
         path: "treasurehunters",
         element: <TreasureHuntersPage />,
       },
-            {
+      {
         path: "restaurantmanagementsystem",
         element: <RestaruantManagementSystemPage />,
+      },
+      {
+        path: "cinemamanagementsystem",
+        element: <CinemaManagementSystemPage />,
       },
     ],
   },
