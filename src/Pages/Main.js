@@ -304,7 +304,7 @@ function Main() {
                 mt: 3,
                 fontSize: { xs: 12, sm: 14, md: 16, lg: 18, xl: 20 },
                 lineHeight: 1.75,
-                color: "rgb(71, 85, 105)",
+                
               }}
             >
               I graduated from NPMG in Sofia with a specialization in Software and
@@ -316,7 +316,6 @@ function Main() {
                 mt: 3,
                 fontSize: { xs: 12, sm: 14, md: 16, lg: 18, xl: 20 },
                 lineHeight: 1.75,
-                color: "rgb(71, 85, 105)",
               }}
             >
               I am responsible, adaptable and comfortable working in a team. I pay

@@ -28,15 +28,7 @@ import { Link } from "react-router-dom";
 
 function Projects() {
   const items = [
-   
-    {
-      imagePath: PersonalInformationAppPic,
-      title: "Personal Information App",
-      text: "Users can save the login credentials for websites they use in the app. They can edit the details at any time, but must enter the information into the app themselves.",
-      url: "personalinformationapp",
-      tags: ["Credentials", "Mobile app", "Java"],
-    },
-     {
+   {
       imagePath: AIModelMaker,
       title: "AI Model Maker",
       text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
@@ -44,9 +36,17 @@ function Projects() {
       tags: ["AI", "Data processing", "React", "Python"]
     },
     {
+      imagePath: PersonalInformationAppPic,
+      title: "Personal Information App",
+      text: "Users can save the login credentials for websites they use in the app. They can edit the details at any time, but must enter the information into the app themselves.",
+      url: "personalinformationapp",
+      tags: ["Credentials", "Mobile app", "Java"],
+    },
+    
+    {
       imagePath: BlindHelper,
       title: "Blind Helper",
-      text: "I developed this project with a friend for NOIT. We reached the national round and placed in the top four. It is a mobile app for people with visual impairments that tells them what is in front of them.",
+      text: "I developed this project with a friend for NOIT. We reached the national round and placed in the top three in general ranking and first in thecategory. It is a mobile app for people with visual impairments that tells them what is in front of them.",
       url: "blindhelper",
       tags: ["Accessibility", "Mobile app", "Java"],
     },
@@ -230,7 +230,7 @@ function Projects() {
                           borderRadius: 1.5,
                           backgroundColor: "#eef3ff",
                           color: "#2457c5",
-                          fontSize: 11,
+                          fontSize: 12,
                         }}
                       />
                     ))}
