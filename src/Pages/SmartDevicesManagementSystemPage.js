@@ -1,7 +1,7 @@
 import React from "react";
-import SafeEntranceHomePage from "../Images/SafeEntranceHomePage.png";
-import SafeEntranceDashboard from "../Images/SafeEntranceLessons.PNG";
-import SafeEntranceLogo from "../Images/logoSafeEntrance.png";
+import SmartDevicesManagementSystemMainPage from "../Images/SmartHomeManagementSystemMainPage.jpg";
+import SmartHomeManagementSystemDevicePage1 from "../Images/SmartHomeManagementSystemDevicePage1.jpg";
+import SmartHomeManagementSystemDevicePage2 from "../Images/SmartHomeManagementSystemDevicePage2.jpg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
 
 function SmartDevicesManagementSystemPage() {
@@ -10,53 +10,60 @@ function SmartDevicesManagementSystemPage() {
       title="Smart Devices Management System"
       dateRange="December 2025 - Marh 2026"
       duration="about 3 months"
-      heroImage={ SafeEntranceLogo}
+      heroImage={ SmartDevicesManagementSystemMainPage }
       heroImageOrientation="portrait"
       achievement="Presented at the large crowd (60-70 people)"
       sourceCodeUrl="https://github.com/alexhr05/smart-devices-management-system"
       overview={[
-        "Safe Entrance is a software project for managing controlled access to rooms and buildings such as homes, offices, and businesses. It aims to make entry management easier without needing to remember which key opens each door.",
-        "The system connects a server, a microprocessor component, users, and administrators. Users control the hardware by sending requests through the server, while administrators manage users through server requests. The components can communicate over a local network or the Internet.",
+        "The Smart Devices Management System is a mobile application for remotely controlling and monitoring connected smart devices. It provides an overview of all devices, their locations, current states, recent activity, and network information. Users can turn devices on or off and configure automated power schedules from an intuitive Android interface.",
+        "The project uses a three-tier architecture consisting of an Android client, a PHP server, and integrated physical devices. The Android application communicates with the server through Retrofit and HTTP requests. The server validates the requests, identifies devices by their MAC addresses, forwards commands to the devices, and sends their responses back to the application. Java, PHP, MySQL, JavaScript, and CSS are used to support the mobile client, server communication, database, and web components.",
       ]}
       technologies={[
-        { name: "PHP", category: "Server-side functionality" },
-        { name: "HTML", category: "Frontend" },
-        { name: "CSS", category: "Styling" },
-        { name: "JavaScript", category: "Interactive behavior" },
-        { name: "MySQL", category: "Database management" },
-        { name: "Microprocessor integration", category: "Access-control hardware" },
+        { name: "Java", category: "Mobile development" },
+        { name: "Retrofit ", category: "HTTP communication between the app and server" },
+        { name: "PHP ", category: "Server-side request handling and authentication" },
+        { name: "MySQL ", category: "Device and activity data management" },
+        { name: "Microprocessor integration", category: "Physical device control" },
        
       ]}
       features={[
         {
-          title: "Manage connected doors",
+          title: "Remote device control",
           description:
-            "View individual entrances and their current lock status from the access-management interface.",
+            "Turn connected devices on or off from the Android application.",
         },
         {
-          title: "Control lock status",
+          title: "Real-time device information",
           description:
-            "Use the interface to lock or unlock a connected entrance and refresh its status.",
+            "View status, location, IP address, MAC address, uptime, and Wi-Fi signal strength.",
         },
         {
-          title: "Manage authorized chips",
+          title: "Activity logs",
           description:
-            "View the registered access chips and their assigned access levels.",
+            "Review previous device actions, reasons for status changes, and timestamps.",
         },
         {
-          title: "Separate user and administrator access",
+          title: "Power scheduling",
           description:
-            "Users submit hardware-control requests through the server, while administrators manage user access.",
+            "Configure device start times, end times, and operating durations.",
+        },
+        
+        {
+          title: "Hardware integration",
+          description:
+            "Send commands to physical devices and receive confirmation responses.",
         },
       ]}
       screenshots={[
         {
-          image: SafeEntranceHomePage,
-          caption: "Safe Entrance public homepage",
+          image: SmartHomeManagementSystemDevicePage1,
+          orientation:"portrait",
+          caption: "Overview of connected devices and their current power states.",
         },
         {
-          image: SafeEntranceDashboard,
-          caption: "Dashboard for doors and authorized access chips",
+          image: SmartHomeManagementSystemDevicePage2,
+          orientation:"portrait",
+          caption: "Activity log and schedules",
         },
       ]}
     />

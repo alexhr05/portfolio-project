@@ -12,6 +12,7 @@ import AwesomeCarGamePage from "./Pages/AwesomeCarGamePage";
 import BankSAASPage from "./Pages/BankSAASPage";
 import RestaruantManagementSystemPage from "./Pages/RestaruantManagementSystemPage";
 import CinemaManagementSystemPage from "./Pages/CinemaManagementSystemPage";
+import SmartDevicesManagementSystemPage from "./Pages/SmartDevicesManagementSystemPage";
 
 const routes = [
   {
@@ -78,6 +79,10 @@ const routes = [
         path: "cinemamanagementsystem",
         element: <CinemaManagementSystemPage />,
       },
+      {
+        path: "smartdevicesmanagementsystem",
+        element: <SmartDevicesManagementSystemPage />,
+      }
     ],
   },
 ];

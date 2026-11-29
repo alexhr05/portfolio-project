@@ -23,6 +23,7 @@ import AwesomeCarGame from "../Images/AwesomeCarGame.PNG";
 import BankSAAS from "../Images/BankSAASLoginPage.PNG";
 import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.png";
 import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.png";
+import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemForProjectPage.jpg";
 import Menu from "./Menu.js";
 import { Link } from "react-router-dom";
 
@@ -34,6 +35,13 @@ function Projects() {
       text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
       url: "aimodelmaker",
       tags: ["AI", "Data processing", "React", "Python"]
+    },
+    {
+      imagePath: SmartDevicesManagementSystem,
+      title: "Smart Devices Management System",
+      text: "This smart devices management system allows users to remotely control and monitor connected smart devices. It provides an overview of all devices, their locations, current states, recent activity, and network information.",
+      url: "smartdevicesmanagementsystem",
+      tags: ["Java", "PHP", "MySQL", "Microprocessor integration"],
     },
     {
       imagePath: PersonalInformationAppPic,
@@ -113,7 +121,7 @@ function Projects() {
       url: "cinemamanagementsystem",
       tags: ["C++", "OOP"],
     },
-        {
+    {
       imagePath: "UniCourses-management-system",
       title: "University Courses Management System",
       text: "This university course management system manages courses, students, and instructors. It supports multiple roles and allows students and instructors to be added.",
