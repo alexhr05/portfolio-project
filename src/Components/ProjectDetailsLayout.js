@@ -202,33 +202,7 @@ function ProjectDetailsLayout({
           }}
         >
           <Stack spacing={2} sx={{ minWidth: 0 }}>
-            {overviewParagraphs.filter(Boolean).length > 0 && (
-              <Paper component="section" elevation={0} sx={panelSx}>
-                <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1.5 }}>
-                  <ArticleOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 19 }} />
-                  <Typography component="h2" sx={{ fontSize: 25, fontWeight: 800 }}>
-                    Project Overview
-                  </Typography>
-                </Box>
-                <Stack spacing={1.5}>
-                  {overviewParagraphs.filter(Boolean).map((paragraph, index) => (
-                    <Typography
-                      key={`${index}-${paragraph.slice(0, 24)}`}
-                      sx={{
-                        color: "rgb(71, 85, 105)",
-                        fontSize: 18,
-                        lineHeight: 1.7,
-                        whiteSpace: "pre-line",
-                      }}
-                    >
-                      {paragraph}
-                    </Typography>
-                  ))}
-                </Stack>
-              </Paper>
-            )}
-
-            {features.length > 0 && (
+ {features.length > 0 && (
               <Paper component="section" elevation={0} sx={panelSx}>
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1.5 }}>
                   <CheckCircleOutlineIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 19 }} />
@@ -274,6 +248,34 @@ function ProjectDetailsLayout({
                 </Stack>
               </Paper>
             )}
+
+            {overviewParagraphs.filter(Boolean).length > 0 && (
+              <Paper component="section" elevation={0} sx={panelSx}>
+                <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1.5 }}>
+                  <ArticleOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 19 }} />
+                  <Typography component="h2" sx={{ fontSize: 25, fontWeight: 800 }}>
+                    Project Overview
+                  </Typography>
+                </Box>
+                <Stack spacing={1.5}>
+                  {overviewParagraphs.filter(Boolean).map((paragraph, index) => (
+                    <Typography
+                      key={`${index}-${paragraph.slice(0, 24)}`}
+                      sx={{
+                        color: "rgb(71, 85, 105)",
+                        fontSize: 18,
+                        lineHeight: 1.7,
+                        whiteSpace: "pre-line",
+                      }}
+                    >
+                      {paragraph}
+                    </Typography>
+                  ))}
+                </Stack>
+              </Paper>
+            )}
+
+           
           </Stack>
 
           {technologies.length > 0 && (
