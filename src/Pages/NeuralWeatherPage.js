@@ -10,16 +10,16 @@ function NeuralWeatherPage() {
       title="Neural Weather"
       heroImage={NeuralWeatherCover}
       heroImageOrientation="portrait"
-      achievement="School project - end of Grade 10"
-      duration="About two weeks"
-      sourceCodeUrl="https://github.com/alexhr05/Multiplayer-Car-Game"
+      duration="About 2 months"
+      dateRange="April 2026 - June 2026"
+      sourceCodeUrl="https://github.com/alexhr05/neural-weather"
       overview={[
-        "Multiplayer Car Game is a two-player racing game made in Python with Pygame as a Grade 10 end-of-year project. Each player controls a car and competes to survive longer while avoiding traffic and obstacles.",
-        "The game uses Pygame for its visuals and physics. It tracks player positions and scores, handles collisions, and displays the winner when the round ends.",
+        "Neural Weather is a machine learning project that predicts weather patterns using neural networks. It analyzes historical weather data to make accurate forecasts.",
+        "The project uses Python and TensorFlow for building and training the neural network models. It processes large datasets to improve prediction accuracy.",
       ]}
       technologies={[
         { name: "Python", category: "Backend" },
-        { name: "Pygame", category: "2D game library" },
+        { name: "TensorFlow", category: "Machine learning framework" },
         { name: "Collision detection", category: "Game mechanics" },
         { name: "Score and time tracking", category: "Gameplay systems" },
       ]}

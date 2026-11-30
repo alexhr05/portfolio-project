@@ -262,7 +262,7 @@ function ProjectDetailsLayout({
                     <Typography
                       key={`${index}-${paragraph.slice(0, 24)}`}
                       sx={{
-                        color: "rgb(71, 85, 105)",
+                        
                         fontSize: 18,
                         lineHeight: 1.7,
                         whiteSpace: "pre-line",
@@ -282,7 +282,7 @@ function ProjectDetailsLayout({
             <Paper component="section" elevation={0} sx={panelSx}>
               <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1.5 }}>
                 <CodeOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 19 }} />
-                <Typography component="h2" sx={{ fontSize: 16, fontWeight: 800 }}>
+                <Typography component="h2" sx={{ fontSize: 25, fontWeight: 800 }}>
                   Technologies Used
                 </Typography>
               </Box>
@@ -299,13 +299,13 @@ function ProjectDetailsLayout({
                       borderRadius: "9px",
                     }}
                   >
-                    <CodeOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 20 }} />
+                    <CodeOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 22 }} />
                     <Box>
-                      <Typography sx={{ fontSize: 14, fontWeight: 700 }}>
+                      <Typography sx={{ fontSize: 16, fontWeight: 700 }}>
                         {technology.name}
                       </Typography>
                       {technology.category && (
-                        <Typography sx={{ color: "rgb(100, 116, 139)", fontSize: 12 }}>
+                        <Typography sx={{ color: "rgb(100, 116, 139)", fontSize: 14 }}>
                           {technology.category}
                         </Typography>
                       )}

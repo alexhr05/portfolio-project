@@ -216,7 +216,7 @@ function Projects() {
                   <Typography
                     sx={{
                       color: "#566174",
-                      fontSize: 14,
+                      fontSize: 16,
                       lineHeight: 1.5,
                       mt: 0.75,
                       display: "-webkit-box",
@@ -238,7 +238,7 @@ function Projects() {
                           borderRadius: 1.5,
                           backgroundColor: "#eef3ff",
                           color: "#2457c5",
-                          fontSize: 12,
+                          fontSize: 14,
                         }}
                       />
                     ))}
