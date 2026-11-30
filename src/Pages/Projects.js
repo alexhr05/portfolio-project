@@ -29,13 +29,6 @@ import { Link } from "react-router-dom";
 
 function Projects() {
   const items = [
-   {
-      imagePath: AIModelMaker,
-      title: "AI Model Maker",
-      text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
-      url: "aimodelmaker",
-      tags: ["AI", "Data processing", "React", "Python"]
-    },
     {
       imagePath: SmartDevicesManagementSystem,
       title: "Smart Devices Management System",
@@ -44,13 +37,20 @@ function Projects() {
       tags: ["Java", "PHP", "MySQL", "Microprocessor integration"],
     },
     {
-      imagePath: PersonalInformationAppPic,
-      title: "Personal Information App",
-      text: "Users can save the login credentials for websites they use in the app. They can edit the details at any time, but must enter the information into the app themselves.",
-      url: "personalinformationapp",
-      tags: ["Credentials", "Mobile app", "Java"],
+      imagePath: CinemaManagementSystem,
+      title: "Cinema Management System",
+      text: "This cinema management system handles theaters, films, and tickets, and supports different user types with different privileges.",
+      url: "cinemamanagementsystem",
+      tags: ["C++", "OOP"],
     },
     
+     {
+      imagePath: RestaurantManagementSystem,
+      title: "Restaurant Management System",
+      text: "This restaurant management system is designed to be effective and easy to use. Depending on their role, users can manage inventory, the menu, orders, and revenue.",
+      url: "restaurantmanagementsystem",
+      tags: ["C++"],
+    },
     {
       imagePath: BlindHelper,
       title: "Blind Helper",
@@ -59,32 +59,18 @@ function Projects() {
       tags: ["Accessibility", "Mobile app", "Java"],
     },
     {
-      imagePath: BankSAAS,
-      title: "Bank SAAS",
-      text: "This application is similar to a simplified banking system. It stores user information, such as names and account balances.",
-      url: "banksaas",
-      tags: ["Java", "SAAS"],
+      imagePath: AIModelMaker,
+      title: "AI Model Maker",
+      text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
+      url: "aimodelmaker",
+      tags: ["AI", "Data processing", "React", "Python"]
     },
     {
-      imagePath: AwesomeCarGame,
-      title: "Awesome Car Game",
-      text: "This project was made for the end of the first semester of Grade 11. One player controls a car and tries to survive as long as possible without crashing into objects falling from above.",
-      url: "awesomecargame",
-      tags: ["Java", "Racing game"],
-    },
-    {
-      imagePath: MultiplayerCarGame,
-      title: "Multiplayer Car Game",
-      text: "This project was made at the end of Grade 10. Two players each control a car and compete to survive as long as possible without crashing into objects falling from above.",
-      url: "multiplayercargame",
-      tags: ["Python", "Pygame",]
-    },
-    {
-      imagePath: PlaneShooterGame,
-      title: "Plane Shooter Game",
-      text: "I made Plane Shooter Game in Grade 10 as an evolution of my previous project. It uses more advanced techniques, and the graphics are designed around aiming at targets.",
-      url: "planeshootergame",
-      tags: ["Python", "PyGame"],
+      imagePath: PersonalInformationAppPic,
+      title: "Personal Information App",
+      text: "Users can save the login credentials for websites they use in the app. They can edit the details at any time, but must enter the information into the app themselves.",
+      url: "personalinformationapp",
+      tags: ["Credentials", "Mobile app", "Java"],
     },
     {
       imagePath: InteractiveElectronics,
@@ -108,19 +94,34 @@ function Projects() {
       tags: ["JavaScript", "HTML", "CSS", "Platform game"],
     },
     {
-      imagePath: RestaurantManagementSystem,
-      title: "Restaurant Management System",
-      text: "This restaurant management system is designed to be effective and easy to use. Depending on their role, users can manage inventory, the menu, orders, and revenue.",
-      url: "restaurantmanagementsystem",
-      tags: ["C++"],
+      imagePath: PlaneShooterGame,
+      title: "Plane Shooter Game",
+      text: "I made Plane Shooter Game in Grade 10 as an evolution of my previous project. It uses more advanced techniques, and the graphics are designed around aiming at targets.",
+      url: "planeshootergame",
+      tags: ["Python", "PyGame"],
     },
     {
-      imagePath: CinemaManagementSystem,
-      title: "Cinema Management System",
-      text: "This cinema management system handles theaters, films, and tickets, and supports different user types with different privileges.",
-      url: "cinemamanagementsystem",
-      tags: ["C++", "OOP"],
+      imagePath: MultiplayerCarGame,
+      title: "Multiplayer Car Game",
+      text: "This project was made at the end of Grade 10. Two players each control a car and compete to survive as long as possible without crashing into objects falling from above.",
+      url: "multiplayercargame",
+      tags: ["Python", "Pygame",]
     },
+  
+    {
+      imagePath: BankSAAS,
+      title: "Bank SAAS",
+      text: "This application is similar to a simplified banking system. It stores user information, such as names and account balances.",
+      url: "banksaas",
+      tags: ["Java", "SAAS"],
+    },
+    {
+      imagePath: AwesomeCarGame,
+      title: "Awesome Car Game",
+      text: "This project was made for the end of the first semester of Grade 11. One player controls a car and tries to survive as long as possible without crashing into objects falling from above.",
+      url: "awesomecargame",
+      tags: ["Java", "Racing game"],
+    }, 
     {
       imagePath: "UniCourses-management-system",
       title: "University Courses Management System",
