@@ -30,9 +30,10 @@ import MailOutlineIcon from "@mui/icons-material/MailOutline";
 import WorkOutlineIcon from "@mui/icons-material/WorkOutline";
 import InsightsOutlinedIcon from "@mui/icons-material/InsightsOutlined";
 import DesktopWindowsOutlinedIcon from "@mui/icons-material/DesktopWindowsOutlined";
-import DnsOutlinedIcon from "@mui/icons-material/DnsOutlined";
+import ApiOutlinedIcon from "@mui/icons-material/ApiOutlined";
 import SettingsOutlinedIcon from "@mui/icons-material/SettingsOutlined";
 import AutoAwesomeOutlinedIcon from "@mui/icons-material/AutoAwesomeOutlined";
+import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
 import Menu from "./Menu.js";
 import { Link as RouterLink } from "react-router-dom";
@@ -62,25 +63,34 @@ function Main() {
       skills: [
         { name: "React & Next.js", level: 78 },
         { name: "JavaScript and TypeScript", level: 86 },
-        { name: "HTML", level: 91 },
+        { name: "HTML & CSS", level: 91 },
+
       ],
     },
     {
       title: "Backend Development",
-      icon: <DnsOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
+      icon: <ApiOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
       skills: [
         { name: "Java", level: 67 },
         { name: "Python", level: 76 },
-        { name: "C++", level: 85 },
+        { name: "C++", level: 90 },
+        { name: "PHP", level: 50 },
       ],
     },
     {
       title: "Tools & DevOps",
       icon: <SettingsOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
       skills: [
-        { name: "Docker & Kubernetes", level: 72 },
-        { name: "AWS / Cloud", level: 74 },
-        { name: "Git & CI/CD", level: 89 },
+        { name: "Docker & Kubernetes", level: 52 },
+        { name: "Git & GitHub", level: 89 },
+      ],
+    },
+    {
+      title: "Database",
+      icon: <StorageOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 18 }} />,
+      skills: [
+        { name: "MySQL", level: 80 },
+        { name: "Microsoft SQL Server 2025", level: 60 },
       ],
     },
     {
