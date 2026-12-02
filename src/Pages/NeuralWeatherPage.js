@@ -3,6 +3,12 @@ import NeuralWeatherArchitechture from "../Images/NeuralWeatherArchitechture.jpg
 import NeuralWeatherColdTemp from "../Images/NeuralWeatherColdTemp.jpg";
 import NeuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import DataObjectOutlinedIcon from "@mui/icons-material/DataObjectOutlined";
+import PsychologyOutlinedIcon from "@mui/icons-material/PsychologyOutlined";
+import ApiOutlinedIcon from "@mui/icons-material/ApiOutlined";
+import CloudDownloadOutlinedIcon from "@mui/icons-material/CloudDownloadOutlined";
+import MapOutlinedIcon from "@mui/icons-material/MapOutlined";
+import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
 function NeuralWeatherPage() {
   return (
@@ -17,12 +23,36 @@ function NeuralWeatherPage() {
         "An offline data pipeline downloads and formats regional ERA5 data, calculates statistical parameters, and trains Keras models. FastAPI loads the resulting models and exposes prediction endpoints, while the client renders the predicted temperature as a Leaflet map contour.",
       ]}
       technologies={[
-        { name: "Python", category: "Data and backend" },
-        { name: "Keras / TensorFlow", category: "Neural network models" },
-        { name: "FastAPI", category: "Prediction API" },
-        { name: "ERA5 / CDS", category: "Historical weather data" },
-        { name: "Leaflet", category: "Interactive map" },
-        { name: "PyArrow / Parquet", category: "Data storage" },
+        {
+          name: "Python",
+          category: "Data and backend",
+          icon: <DataObjectOutlinedIcon sx={{ color: "#3776ab", fontSize: 24 }} />,
+        },
+        {
+          name: "Keras / TensorFlow",
+          category: "Neural network models",
+          icon: <PsychologyOutlinedIcon sx={{ color: "#ff6f00", fontSize: 24 }} />,
+        },
+        {
+          name: "FastAPI",
+          category: "Prediction API",
+          icon: <ApiOutlinedIcon sx={{ color: "#009688", fontSize: 24 }} />,
+        },
+        {
+          name: "ERA5 / CDS",
+          category: "Historical weather data",
+          icon: <CloudDownloadOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
+        {
+          name: "Leaflet",
+          category: "Interactive map",
+          icon: <MapOutlinedIcon sx={{ color: "#65a30d", fontSize: 24 }} />,
+        },
+        {
+          name: "PyArrow / Parquet",
+          category: "Data storage",
+          icon: <StorageOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
