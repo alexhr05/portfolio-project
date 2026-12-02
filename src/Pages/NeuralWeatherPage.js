@@ -1,60 +1,59 @@
 import React from "react";
-import MultiplayerCarGamePlay from "../Images/MultiplayerCarGamePlay.PNG";
-import MultiplayerCarGameResults from "../Images/multiplayerCarGameWinLose.PNG";
-import MultiplayerCarGameCover from "../Images/multiplayerCarGame.PNG";
+import NeuralWeatherArchitechture from "../Images/NeuralWeatherArchitechture.jpg";
+import NeuralWeatherColdTemp from "../Images/NeuralWeatherColdTemp.jpg";
+import NeuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
 
 function NeuralWeatherPage() {
   return (
     <ProjectDetailsLayout
       title="Neural Weather"
-      heroImage={NeuralWeatherCover}
-      heroImageOrientation="portrait"
+      heroImage={NeuralWeatherHotTemp}
       duration="About 2 months"
       dateRange="April 2026 - June 2026"
       sourceCodeUrl="https://github.com/alexhr05/neural-weather"
       overview={[
-        "Neural Weather is a machine learning project that predicts weather patterns using neural networks. It analyzes historical weather data to make accurate forecasts.",
-        "The project uses Python and TensorFlow for building and training the neural network models. It processes large datasets to improve prediction accuracy.",
+        "Neural Weather is an interactive temperature-prediction application for Bulgaria. It combines a browser-based map with neural network models trained on historical ERA5 weather data. I work together with a team of two colleagues to develop the application, which is built with Python, Keras, FastAPI.",
+        "An offline data pipeline downloads and formats regional ERA5 data, calculates statistical parameters, and trains Keras models. FastAPI loads the resulting models and exposes prediction endpoints, while the client renders the predicted temperature as a Leaflet map contour.",
       ]}
       technologies={[
-        { name: "Python", category: "Backend" },
-        { name: "TensorFlow", category: "Machine learning framework" },
-        { name: "Collision detection", category: "Game mechanics" },
-        { name: "Score and time tracking", category: "Gameplay systems" },
+        { name: "Python", category: "Data and backend" },
+        { name: "Keras / TensorFlow", category: "Neural network models" },
+        { name: "FastAPI", category: "Prediction API" },
+        { name: "ERA5 / CDS", category: "Historical weather data" },
+        { name: "Leaflet", category: "Interactive map" },
+        { name: "PyArrow / Parquet", category: "Data storage" },
       ]}
       features={[
         {
-          title: "Two-player racing",
-          description:
-            "Two players compete in the same round, with each player's score tracked separately.",
+          title: "Map-based temperature predictions",
+          description: "Select a date and time to visualize predicted temperatures across Bulgaria.",
         },
         {
-          title: "Avoid traffic and obstacles",
-          description:
-            "Dodge cars and objects on the road to stay in the game longer.",
+          title: "Offline model-training pipeline",
+          description: "Download ERA5 data, format features, normalize values, and train regional models.",
         },
         {
-          title: "Score and timer display",
-          description:
-            "Follow both players' scores and the elapsed time during gameplay.",
+          title: "Multiple trained models",
+          description: "Choose a saved Keras model when requesting a prediction.",
         },
         {
-          title: "Round results screen",
-          description:
-            "When the round ends, the game shows which player won and which player lost.",
+          title: "Temperature contour legend",
+          description: "Compare minimum and maximum predicted temperatures directly on the map.",
         },
       ]}
       screenshots={[
         {
-          image: MultiplayerCarGamePlay,
-          caption: "Two-player race in progress",
-          orientation: "portrait",
+          image: NeuralWeatherHotTemp,
+          caption: "Summer temperature prediction",
         },
         {
-          image: MultiplayerCarGameResults,
-          caption: "Winner and loser results screen",
-          orientation: "portrait",
+          image: NeuralWeatherColdTemp,
+          caption: "Winter temperature prediction",
+        },
+        {
+          image: NeuralWeatherArchitechture,
+          caption: "Neural network architecture diagram",
         },
       ]}
     />
