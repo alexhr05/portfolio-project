@@ -1,7 +1,9 @@
 import React from "react";
 import PersonalInformationCredentials from "../Images/PersonalInformationCredentialsLogoHomePage.jpg";
 import PersonalInformationCredentialsLogoEditingPage from "../Images/PersonalInformationCredentialsLogoEditingPage.jpg";
+import JavaLogo from "../Images/Java.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import LockOutlinedIcon from "@mui/icons-material/LockOutlined";
 
 function PersonalInformationCredentialsPage() {
   return (
@@ -15,8 +17,12 @@ function PersonalInformationCredentialsPage() {
         "The app is designed to protect a person's personal data by storing it directly on their phone. It allows users to record all their login information for various websites or apps in an easy and quick way.",
       ]}
       technologies={[
-        { name: "Java", category: "Android app" },
-        { name: "Encrypted local storage", category: "Data security" },
+        { name: "Java", category: "Android app", image: JavaLogo },
+        {
+          name: "Encrypted local storage",
+          category: "Data security",
+          icon: <LockOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

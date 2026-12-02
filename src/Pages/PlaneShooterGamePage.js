@@ -1,7 +1,11 @@
 import PlaneShooterGamePlay from "../Images/PlaneShooterGamePlay.png";
 import PlaneShooterGameStartScreen from "../Images/PlaneShooterGameStartScreen.png";
 import PlaneShooterGameCover from "../Images/planeShooterGameMiddlePart.png";
+import PythonLogo from "../Images/Python.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import SportsEsportsOutlinedIcon from "@mui/icons-material/SportsEsportsOutlined";
+import AccountTreeOutlinedIcon from "@mui/icons-material/AccountTreeOutlined";
+import DashboardOutlinedIcon from "@mui/icons-material/DashboardOutlined";
 
 function PlaneShooterGamePage() {
   return (
@@ -17,10 +21,22 @@ function PlaneShooterGamePage() {
         "The gameplay is centered around aiming at targets. The project was developed over about one to two weeks, with a focus on improving reflexes, observation, and concentration.",
       ]}
       technologies={[
-        { name: "Python", category: "Programming language" },
-        { name: "Pygame", category: "2D game library" },
-        { name: "Object-oriented programming", category: "Class-based game logic" },
-        { name: "Game state and HUD", category: "Gameplay systems" },
+        { name: "Python", category: "Programming language", image: PythonLogo },
+        {
+          name: "Pygame",
+          category: "2D game library",
+          icon: <SportsEsportsOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
+        {
+          name: "Object-oriented programming",
+          category: "Class-based game logic",
+          icon: <AccountTreeOutlinedIcon sx={{ color: "#2563eb", fontSize: 24 }} />,
+        },
+        {
+          name: "Game state and HUD",
+          category: "Gameplay systems",
+          icon: <DashboardOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
