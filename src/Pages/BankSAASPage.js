@@ -2,7 +2,11 @@ import React from "react";
 import BankSAASShowLoanPage from "../Images/BankSAASShowLoanPage.PNG";
 import BankSAASShowReportPage from "../Images/BankSAASShowReportPage.PNG";
 import BankSAASLoginPage from "../Images/BankSAASLoginPage.PNG";
+import JavaLogo from "../Images/Java.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import DesktopWindowsOutlinedIcon from "@mui/icons-material/DesktopWindowsOutlined";
+import CalculateOutlinedIcon from "@mui/icons-material/CalculateOutlined";
+import FilterAltOutlinedIcon from "@mui/icons-material/FilterAltOutlined";
 
 function BankSAASPage() {
   return (
@@ -15,10 +19,22 @@ function BankSAASPage() {
         "The application includes a loan repayment calculator. Users enter a loan amount, term, and interest rate to calculate the repayment amount. A client report also provides sorting and filtering options for the displayed financial data.",
       ]}
       technologies={[
-        { name: "Java", category: "Programming language" },
-        { name: "Desktop GUI", category: "User interface" },
-        { name: "Loan calculation", category: "Financial feature" },
-        { name: "Sorting and filtering", category: "Report tools" },
+        { name: "Java", category: "Programming language", image: JavaLogo },
+        {
+          name: "Desktop GUI",
+          category: "User interface",
+          icon: <DesktopWindowsOutlinedIcon sx={{ color: "#2563eb", fontSize: 24 }} />,
+        },
+        {
+          name: "Loan calculation",
+          category: "Financial feature",
+          icon: <CalculateOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
+        {
+          name: "Sorting and filtering",
+          category: "Report tools",
+          icon: <FilterAltOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

@@ -1,7 +1,12 @@
 import React from "react";
 import BlindHelperLogo from "../Images/logoBlindHelper.jpg";
 import BlindHelperScreenshot from "../Images/blindHelperScreenShot.jpg";
+import JavaLogo from "../Images/Java.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import PsychologyOutlinedIcon from "@mui/icons-material/PsychologyOutlined";
+import MicNoneOutlinedIcon from "@mui/icons-material/MicNoneOutlined";
+import SensorsOutlinedIcon from "@mui/icons-material/SensorsOutlined";
+import CameraAltOutlinedIcon from "@mui/icons-material/CameraAltOutlined";
 
 function BlindHelperPage() {
   return (
@@ -18,11 +23,27 @@ function BlindHelperPage() {
         "The program stops searching for the specified object when the user finds it and tells the search to stop. The user can say “stop” or “stop it,” and the program will stop searching, and the app will begin listening for new commands. When we want to exit the program and have it stop, we must say “exit the program.” The program contains predefined data and parameters for a specific number of objects. This list will be continuously expanded as the server-side program is improved.",
       ]}
       technologies={[
-        { name: "Java", category: "Android application" },
-        { name: "Object recognition", category: "Computer vision" },
-        { name: "Voice commands", category: "Hands-free control" },
-        { name: "Accelerometer", category: "Device sensors" },
-        { name: "Camera", category: "Image input" },
+        { name: "Java", category: "Android application", image: JavaLogo },
+        {
+          name: "Object recognition",
+          category: "Computer vision",
+          icon: <PsychologyOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
+        {
+          name: "Voice commands",
+          category: "Hands-free control",
+          icon: <MicNoneOutlinedIcon sx={{ color: "#2563eb", fontSize: 24 }} />,
+        },
+        {
+          name: "Accelerometer",
+          category: "Device sensors",
+          icon: <SensorsOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
+        {
+          name: "Camera",
+          category: "Image input",
+          icon: <CameraAltOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
