@@ -305,12 +305,12 @@ function ProjectDetailsLayout({
                         src={technology.image}
                         alt=""
                         aria-hidden="true"
-                        sx={{ width: 24, height: 24, objectFit: "contain", flexShrink: 0 }}
+                        sx={{ width: 24, height: 24, objectFit: "contain" }}
                       />
                     ) : (
                       technology.icon || (
                         <CodeOutlinedIcon
-                          sx={{ color: "rgb(37, 99, 235)", fontSize: 22, flexShrink: 0 }}
+                          sx={{ color: "rgb(37, 99, 235)", fontSize: 22 }}
                         />
                       )
                     )}

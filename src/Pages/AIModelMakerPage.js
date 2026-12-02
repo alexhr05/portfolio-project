@@ -1,8 +1,11 @@
 import React from "react";
 import AIModelMaker from "../Images/AIModelMaker.PNG";
 import AIModelMakerModelCharacteristics from "../Images/AIModelMakerModelCharacteristics.PNG";
+import ReactLogo from "../Images/React.svg";
+import PythonLogo from "../Images/Python.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
-
+import PsychologyOutlinedIcon from "@mui/icons-material/PsychologyOutlined";
+import BarChartOutlinedIcon from "@mui/icons-material/BarChartOutlined";
 
 function AIModelMakerPage() {
   return (
@@ -16,10 +19,18 @@ function AIModelMakerPage() {
         "The application can quickly and efficiently analyze large volumes of data. A neural network can then be trained to predict a result or a specific value based on the input information provided. The application is designed to be user-friendly, allowing users to easily navigate through the different functionalities and features. It provides a seamless experience for users to upload datasets, train models, and evaluate predictions.",
       ]}
       technologies={[
-        { name: "React", category: "Frontend" },
-        { name: "Python", category: "Backend" },
-        { name: "AI / Machine Learning", category: "Model training" },
-        { name: "Data processing", category: "Analytics" },
+        { name: "React", category: "Frontend", image: ReactLogo },
+        { name: "Python", category: "Backend", image: PythonLogo },
+        {
+          name: "AI / Machine Learning",
+          category: "Model training",
+          icon: <PsychologyOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
+        {
+          name: "Data processing",
+          category: "Analytics",
+          icon: <BarChartOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
