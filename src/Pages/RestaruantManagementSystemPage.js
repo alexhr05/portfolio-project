@@ -2,7 +2,9 @@ import React from "react";
 import RestaruantManagementSystemManagerOverview from "../Images/RestaruantManagementSystemManagerOverview.png";
 import RestaruantManagementSystemWaiterOverview from "../Images/RestaruantManagementSystemWaiterOverview.png";
 import RestaruantManagementSystemLogo from "../Images/RestaruantManagementSystemWelcomeTitle.png";
+import CPlusPlusLogo from "../Images/CPlusPlus.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import TerminalOutlinedIcon from "@mui/icons-material/TerminalOutlined";
 
 function RestaruantManagementSystemPage() {
   return (
@@ -17,8 +19,12 @@ function RestaruantManagementSystemPage() {
         "The Restaurant Management System is a C++ command-line application that helps restaurant staff manage menus, orders, and inventory through separate manager and waiter workflows. Waiters can view the menu, place or cancel orders, and review past orders, while managers can update menu items and stock, review daily profits, and generate reports.",
       ]}
       technologies={[
-        { name: "C++", category: "Programming language" },
-        { name: "Command-line interface", category: "User interface" },
+        { name: "C++", category: "Programming language", image: CPlusPlusLogo },
+        {
+          name: "Command-line interface",
+          category: "User interface",
+          icon: <TerminalOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

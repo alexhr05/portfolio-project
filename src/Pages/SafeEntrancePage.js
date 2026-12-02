@@ -2,7 +2,13 @@ import React from "react";
 import SafeEntranceHomePage from "../Images/SafeEntranceHomePage.png";
 import SafeEntranceDashboard from "../Images/SafeEntranceLessons.PNG";
 import SafeEntranceLogo from "../Images/logoSafeEntrance.png";
+import PHPLogo from "../Images/PHP.svg";
+import HTMLLogo from "../Images/HTML.svg";
+import CSSLogo from "../Images/CSS.svg";
+import JavaScriptLogo from "../Images/JavaScript.svg";
+import MySQLLogo from "../Images/MySQL.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import DeveloperBoardOutlinedIcon from "@mui/icons-material/DeveloperBoardOutlined";
 
 function SafeEntrancePage() {
   return (
@@ -20,12 +26,16 @@ function SafeEntrancePage() {
         "The system connects a server, a microprocessor component, users, and administrators. Users control the hardware by sending requests through the server, while administrators manage users through server requests. The components can communicate over a local network or the Internet.",
       ]}
       technologies={[
-        { name: "PHP", category: "Server-side functionality" },
-        { name: "HTML", category: "Frontend" },
-        { name: "CSS", category: "Styling" },
-        { name: "JavaScript", category: "Interactive behavior" },
-        { name: "MySQL", category: "Database management" },
-        { name: "Microprocessor integration", category: "Access-control hardware" },
+        { name: "PHP", category: "Server-side functionality", image: PHPLogo },
+        { name: "HTML", category: "Frontend", image: HTMLLogo },
+        { name: "CSS", category: "Styling", image: CSSLogo },
+        { name: "JavaScript", category: "Interactive behavior", image: JavaScriptLogo },
+        { name: "MySQL", category: "Database management", image: MySQLLogo },
+        {
+          name: "Microprocessor integration",
+          category: "Access-control hardware",
+          icon: <DeveloperBoardOutlinedIcon sx={{ color: "#2563eb", fontSize: 24 }} />,
+        },
        
       ]}
       features={[
