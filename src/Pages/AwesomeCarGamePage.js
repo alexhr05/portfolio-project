@@ -1,7 +1,11 @@
 import React from "react";
 import AwesomeCarGameImage from "../Images/AwesomeCarGame.PNG";
 import AwesomeCarGamePlay from "../Images/AwesomeCarGamePlay.PNG";
+import JavaLogo from "../Images/Java.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import GridViewOutlinedIcon from "@mui/icons-material/GridViewOutlined";
+import CarCrashOutlinedIcon from "@mui/icons-material/CarCrashOutlined";
+import MonitorHeartOutlinedIcon from "@mui/icons-material/MonitorHeartOutlined";
 
 function AwesomeCarGamePage() {
   return (
@@ -15,10 +19,22 @@ function AwesomeCarGamePage() {
         "The game displays the player's score and remaining health during play. Collisions put the player's health at risk, so the goal is to keep driving and achieve a higher score.",
       ]}
       technologies={[
-        { name: "Java", category: "Programming language" },
-        { name: "2D graphics", category: "Game visuals" },
-        { name: "Collision handling", category: "Game mechanics" },
-        { name: "Score and health tracking", category: "Gameplay system" },
+        { name: "Java", category: "Programming language", image: JavaLogo },
+        {
+          name: "2D graphics",
+          category: "Game visuals",
+          icon: <GridViewOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
+        {
+          name: "Collision handling",
+          category: "Game mechanics",
+          icon: <CarCrashOutlinedIcon sx={{ color: "#dc2626", fontSize: 24 }} />,
+        },
+        {
+          name: "Score and health tracking",
+          category: "Gameplay system",
+          icon: <MonitorHeartOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
