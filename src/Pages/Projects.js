@@ -24,11 +24,20 @@ import BankSAAS from "../Images/BankSAASLoginPage.PNG";
 import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.png";
 import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.png";
 import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemForProjectPage.jpg";
+import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
+
 import Menu from "./Menu.js";
 import { Link } from "react-router-dom";
 
 function Projects() {
   const items = [
+    {
+      imagePath: neuralWeatherHotTemp,
+      title: "Neural Weather",
+      text: "Neural Weather is an interactive temperature-prediction application for Bulgaria. It combines a browser-based map with neural network models trained on historical ERA5 weather data.",
+      url: "neuralweather",
+      tags: ["Python", "Keras", "FastAPI", "ERA5", "Leaflet"],
+    },
     {
       imagePath: SmartDevicesManagementSystem,
       title: "Smart Devices Management System",
@@ -44,7 +53,7 @@ function Projects() {
       tags: ["C++", "OOP"],
     },
     
-     {
+    {
       imagePath: RestaurantManagementSystem,
       title: "Restaurant Management System",
       text: "This restaurant management system is designed to be effective and easy to use. Depending on their role, users can manage inventory, the menu, orders, and revenue.",

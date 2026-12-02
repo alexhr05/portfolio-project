@@ -13,6 +13,7 @@ import BankSAASPage from "./Pages/BankSAASPage";
 import RestaruantManagementSystemPage from "./Pages/RestaruantManagementSystemPage";
 import CinemaManagementSystemPage from "./Pages/CinemaManagementSystemPage";
 import SmartDevicesManagementSystemPage from "./Pages/SmartDevicesManagementSystemPage";
+import NeuralWeatherPage from "./Pages/NeuralWeatherPage";
 
 const routes = [
   {
@@ -82,6 +83,10 @@ const routes = [
       {
         path: "smartdevicesmanagementsystem",
         element: <SmartDevicesManagementSystemPage />,
+      },
+      {
+        path: "neuralweather",
+        element: <NeuralWeatherPage />,
       }
     ],
   },
