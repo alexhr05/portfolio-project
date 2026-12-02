@@ -2,7 +2,12 @@ import React from "react";
 import SmartDevicesManagementSystemMainPage from "../Images/SmartHomeManagementSystemMainPage.jpg";
 import SmartHomeManagementSystemDevicePage1 from "../Images/SmartHomeManagementSystemDevicePage1.jpg";
 import SmartHomeManagementSystemDevicePage2 from "../Images/SmartHomeManagementSystemDevicePage2.jpg";
+import JavaLogo from "../Images/Java.svg";
+import PHPLogo from "../Images/PHP.svg";
+import MySQLLogo from "../Images/MySQL.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import SyncAltOutlinedIcon from "@mui/icons-material/SyncAltOutlined";
+import DeveloperBoardOutlinedIcon from "@mui/icons-material/DeveloperBoardOutlined";
 
 function SmartDevicesManagementSystemPage() {
   return (
@@ -19,12 +24,27 @@ function SmartDevicesManagementSystemPage() {
         "The project uses a three-tier architecture consisting of an Android client, a PHP server, and integrated physical devices. The Android application communicates with the server through Retrofit and HTTP requests. The server validates the requests, identifies devices by their MAC addresses, forwards commands to the devices, and sends their responses back to the application. Java, PHP, MySQL, JavaScript, and CSS are used to support the mobile client, server communication, database, and web components.",
       ]}
       technologies={[
-        { name: "Java", category: "Mobile development" },
-        { name: "Retrofit ", category: "HTTP communication between the app and server" },
-        { name: "PHP ", category: "Server-side request handling and authentication" },
-        { name: "MySQL ", category: "Device and activity data management" },
-        { name: "Microprocessor integration", category: "Physical device control" },
-       
+        { name: "Java", category: "Mobile development", image: JavaLogo },
+        {
+          name: "Retrofit",
+          category: "HTTP communication between the app and server",
+          icon: <SyncAltOutlinedIcon sx={{ color: "#2563eb", fontSize: 24 }} />,
+        },
+        {
+          name: "PHP",
+          category: "Server-side request handling and authentication",
+          image: PHPLogo,
+        },
+        {
+          name: "MySQL",
+          category: "Device and activity data management",
+          image: MySQLLogo,
+        },
+        {
+          name: "Microprocessor integration",
+          category: "Physical device control",
+          icon: <DeveloperBoardOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

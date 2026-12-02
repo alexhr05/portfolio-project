@@ -14,6 +14,7 @@ import RestaruantManagementSystemPage from "./Pages/RestaruantManagementSystemPa
 import CinemaManagementSystemPage from "./Pages/CinemaManagementSystemPage";
 import SmartDevicesManagementSystemPage from "./Pages/SmartDevicesManagementSystemPage";
 import NeuralWeatherPage from "./Pages/NeuralWeatherPage";
+import UniversityCoursesManagementSystemPage from "./Pages/UniversityCoursesManagementSystemPage";
 
 const routes = [
   {
@@ -87,7 +88,11 @@ const routes = [
       {
         path: "neuralweather",
         element: <NeuralWeatherPage />,
-      }
+      },
+      {
+        path: "unicoursesmanagementsystem",
+        element: <UniversityCoursesManagementSystemPage />,
+      },
     ],
   },
 ];

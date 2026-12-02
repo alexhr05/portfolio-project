@@ -2,7 +2,11 @@ import React from "react";
 import TreasureHuntersGame from "../Images/TreasureHuntersGame.png";
 import TreasureHuntersHomePage from "../Images/treasureHunters.png";
 import TreasureHuntersLogo from "../Images/logoTreasureHunters.png";
+import JavaScriptLogo from "../Images/JavaScript.svg";
+import HTMLLogo from "../Images/HTML.svg";
+import CSSLogo from "../Images/CSS.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import SportsEsportsOutlinedIcon from "@mui/icons-material/SportsEsportsOutlined";
 
 function TreasureHuntersPage() {
   return (
@@ -19,10 +23,14 @@ function TreasureHuntersPage() {
         "Designed for children around 7-11 years old, the game offers a fun way to practice orientation, focus, and observation. Players guide a character through levels, collect diamonds, and try to complete each map.",
       ]}
       technologies={[
-        { name: "JavaScript", category: "Game logic and interactions" },
-        { name: "HTML", category: "Web page structure" },
-        { name: "CSS", category: "Web page styling" },
-        { name: "2D platform game", category: "Game genre" },
+        { name: "JavaScript", category: "Game logic and interactions", image: JavaScriptLogo },
+        { name: "HTML", category: "Web page structure", image: HTMLLogo },
+        { name: "CSS", category: "Web page styling", image: CSSLogo },
+        {
+          name: "2D platform game",
+          category: "Game genre",
+          icon: <SportsEsportsOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

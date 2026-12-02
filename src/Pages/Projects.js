@@ -25,6 +25,7 @@ import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelc
 import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.png";
 import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemForProjectPage.jpg";
 import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
+import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.png";
 
 import Menu from "./Menu.js";
 import { Link } from "react-router-dom";
@@ -45,14 +46,6 @@ function Projects() {
       url: "smartdevicesmanagementsystem",
       tags: ["Java", "PHP", "MySQL", "Microprocessor integration"],
     },
-    {
-      imagePath: CinemaManagementSystem,
-      title: "Cinema Management System",
-      text: "This cinema management system handles theaters, films, and tickets, and supports different user types with different privileges.",
-      url: "cinemamanagementsystem",
-      tags: ["C++", "OOP"],
-    },
-    
     {
       imagePath: RestaurantManagementSystem,
       title: "Restaurant Management System",
@@ -103,6 +96,13 @@ function Projects() {
       tags: ["JavaScript", "HTML", "CSS", "Platform game"],
     },
     {
+      imagePath: CinemaManagementSystem,
+      title: "Cinema Management System",
+      text: "This cinema management system handles theaters, films, and tickets, and supports different user types with different privileges.",
+      url: "cinemamanagementsystem",
+      tags: ["C++", "OOP"],
+    },
+    {
       imagePath: PlaneShooterGame,
       title: "Plane Shooter Game",
       text: "I made Plane Shooter Game in Grade 10 as an evolution of my previous project. It uses more advanced techniques, and the graphics are designed around aiming at targets.",
@@ -132,7 +132,7 @@ function Projects() {
       tags: ["Java", "Racing game"],
     }, 
     {
-      imagePath: "UniCourses-management-system",
+      imagePath: UniversityCoursesManagementSystem,
       title: "University Courses Management System",
       text: "This university course management system manages courses, students, and instructors. It supports multiple roles and allows students and instructors to be added.",
       url: "unicoursesmanagementsystem",
