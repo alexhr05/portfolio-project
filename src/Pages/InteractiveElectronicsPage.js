@@ -3,8 +3,12 @@ import React from "react";
 import InteractiveElectronicsHomePage from "../Images/InteractiveelectronicsHomePage.png";
 import InteractiveElectronicsExercisePage from "../Images/InteractiveElectronicsExercisePage.PNG";
 import InteractiveElectronicsLogo from "../Images/logoInteractiveElectronics.png";
-
+import JavaScriptLogo from "../Images/JavaScript.svg";
+import PHPLogo from "../Images/PHP.svg";
+import HTMLLogo from "../Images/HTML.svg";
+import CSSLogo from "../Images/CSS.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import ElectricBoltOutlinedIcon from "@mui/icons-material/ElectricBoltOutlined";
 
 function InteractiveElectronicsPage() {
   return (
@@ -21,11 +25,15 @@ function InteractiveElectronicsPage() {
         "The program supports full userLogin functionality. The following are supported: registration/login/logout/password change/forgotten password/automatic logout after a specified period of inactivity. User settings are saved in the session and retained until the EXIT button is clicked or the browser is closed",
       ]}
       technologies={[
-        { name: "JavaScript", category: "Interactive behavior" },
-        { name: "PHP", category: "Server-side functionality" },
-        { name: "HTML", category: "Page structure" },
-        { name: "CSS", category: "Styling" },
-        { name: "Electronics", category: "Learning subject" },
+        { name: "JavaScript", category: "Interactive behavior", image: JavaScriptLogo },
+        { name: "PHP", category: "Server-side functionality", image: PHPLogo },
+        { name: "HTML", category: "Page structure", image: HTMLLogo },
+        { name: "CSS", category: "Styling", image: CSSLogo },
+        {
+          name: "Electronics",
+          category: "Learning subject",
+          icon: <ElectricBoltOutlinedIcon sx={{ color: "#eab308", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

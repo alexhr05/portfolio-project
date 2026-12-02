@@ -2,7 +2,11 @@ import React from "react";
 import MultiplayerCarGamePlay from "../Images/MultiplayerCarGamePlay.PNG";
 import MultiplayerCarGameResults from "../Images/multiplayerCarGameWinLose.PNG";
 import MultiplayerCarGameCover from "../Images/multiplayerCarGame.PNG";
+import PythonLogo from "../Images/Python.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import SportsEsportsOutlinedIcon from "@mui/icons-material/SportsEsportsOutlined";
+import CarCrashOutlinedIcon from "@mui/icons-material/CarCrashOutlined";
+import TimerOutlinedIcon from "@mui/icons-material/TimerOutlined";
 
 function MultiplayerCarGamePage() {
   return (
@@ -18,10 +22,22 @@ function MultiplayerCarGamePage() {
         "The game uses Pygame for its visuals and physics. It tracks player positions and scores, handles collisions, and displays the winner when the round ends.",
       ]}
       technologies={[
-        { name: "Python", category: "Backend" },
-        { name: "Pygame", category: "2D game library" },
-        { name: "Collision detection", category: "Game mechanics" },
-        { name: "Score and time tracking", category: "Gameplay systems" },
+        { name: "Python", category: "Programming language", image: PythonLogo },
+        {
+          name: "Pygame",
+          category: "2D game library",
+          icon: <SportsEsportsOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
+        },
+        {
+          name: "Collision detection",
+          category: "Game mechanics",
+          icon: <CarCrashOutlinedIcon sx={{ color: "#dc2626", fontSize: 24 }} />,
+        },
+        {
+          name: "Score and time tracking",
+          category: "Gameplay systems",
+          icon: <TimerOutlinedIcon sx={{ color: "#0284c7", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {

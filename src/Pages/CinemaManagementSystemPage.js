@@ -2,7 +2,9 @@ import React from "react";
 import CinemaManagementSystemAdminPanel from "../Images/CinemaManagementSystemAdminPanel.png";
 import CinemaManagementSystemDefaultUserCommands from "../Images/CinemaManagementSystemDefaultUserCommands.png";
 import CinemaManagementSystemLogo from "../Images/CinemaManagementSystemWelcomeTitle.png";
+import CPlusPlusLogo from "../Images/CPlusPlus.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
+import TerminalOutlinedIcon from "@mui/icons-material/TerminalOutlined";
 
 function CinemaManagementSystemPage() {
   return (
@@ -16,8 +18,12 @@ function CinemaManagementSystemPage() {
         "Administrators can add, update, and remove movies, create sessions, manage halls, and review user histories and tickets. Users can browse movies, buy tickets, and view their watched-movie history. Movie records include details such as type, title, rating, duration, production year, and genre.",
       ]}
       technologies={[
-        { name: "C++", category: "Programming language" },
-        { name: "Command-line interface", category: "User interface" },
+        { name: "C++", category: "Programming language", image: CPlusPlusLogo },
+        {
+          name: "Command-line interface",
+          category: "User interface",
+          icon: <TerminalOutlinedIcon sx={{ color: "#16a34a", fontSize: 24 }} />,
+        },
       ]}
       features={[
         {
