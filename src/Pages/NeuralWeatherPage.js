@@ -2,12 +2,14 @@ import React from "react";
 import NeuralWeatherArchitechture from "../Images/NeuralWeatherArchitechture.jpg";
 import NeuralWeatherColdTemp from "../Images/NeuralWeatherColdTemp.jpg";
 import NeuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
+import PythonLogo from "../Images/Python.svg";
+import KerasLogo from "../Images/Keras.svg";
+import TensorFlowLogo from "../Images/TensorFlow.svg";
+import FastAPILogo from "../Images/FastAPI.svg";
+import LeafletLogo from "../Images/Leaflet.svg";
+import ApacheArrowLogo from "../Images/ApacheArrow.svg";
 import ProjectDetailsLayout from "../Components/ProjectDetailsLayout";
-import DataObjectOutlinedIcon from "@mui/icons-material/DataObjectOutlined";
-import PsychologyOutlinedIcon from "@mui/icons-material/PsychologyOutlined";
-import ApiOutlinedIcon from "@mui/icons-material/ApiOutlined";
 import CloudDownloadOutlinedIcon from "@mui/icons-material/CloudDownloadOutlined";
-import MapOutlinedIcon from "@mui/icons-material/MapOutlined";
 import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
 function NeuralWeatherPage() {
@@ -26,17 +28,22 @@ function NeuralWeatherPage() {
         {
           name: "Python",
           category: "Data and backend",
-          icon: <DataObjectOutlinedIcon sx={{ color: "#3776ab", fontSize: 24 }} />,
+          image: PythonLogo,
         },
         {
-          name: "Keras / TensorFlow",
-          category: "Neural network models",
-          icon: <PsychologyOutlinedIcon sx={{ color: "#ff6f00", fontSize: 24 }} />,
+          name: "Keras",
+          category: "Neural network framework",
+          image: KerasLogo,
+        },
+        {
+          name: "TensorFlow",
+          category: "Machine learning framework",
+          image: TensorFlowLogo,
         },
         {
           name: "FastAPI",
           category: "Prediction API",
-          icon: <ApiOutlinedIcon sx={{ color: "#009688", fontSize: 24 }} />,
+          image: FastAPILogo,
         },
         {
           name: "ERA5 / CDS",
@@ -46,11 +53,16 @@ function NeuralWeatherPage() {
         {
           name: "Leaflet",
           category: "Interactive map",
-          icon: <MapOutlinedIcon sx={{ color: "#65a30d", fontSize: 24 }} />,
+          image: LeafletLogo,
         },
         {
-          name: "PyArrow / Parquet",
-          category: "Data storage",
+          name: "Apache Arrow (PyArrow)",
+          category: "Data processing",
+          image: ApacheArrowLogo,
+        },
+        {
+          name: "Parquet",
+          category: "Columnar data format",
           icon: <StorageOutlinedIcon sx={{ color: "#7c3aed", fontSize: 24 }} />,
         },
       ]}
