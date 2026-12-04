@@ -56,7 +56,7 @@ function Projects() {
     {
       imagePath: BlindHelper,
       title: "Blind Helper",
-      text: "I developed this project with a friend for NOIT. We reached the national round and placed in the top three in general ranking and first in thecategory. It is a mobile app for people with visual impairments that tells them what is in front of them.",
+      text: "I developed this project with a friend for NOIT. We reached the national round and placed in the top three in general ranking and first in the category. It is a mobile app for people with visual impairments that tells them what is in front of them.",
       url: "blindhelper",
       tags: ["Accessibility", "Mobile app", "Java"],
     },
@@ -76,7 +76,7 @@ function Projects() {
     },
     {
       imagePath: InteractiveElectronics,
-      title: "Interacitve Electronics",
+      title: "Interactive Electronics",
       text: "I developed this project for NOIT, reached the national round, and placed in the top six. It is a self-learning website where users can develop their electronics skills.",
       url: "interactiveelectronics",
       tags: ["Javascript", "PHP", "HTML", "CSS", "Electronics"],
@@ -90,7 +90,7 @@ function Projects() {
     },
     {
       imagePath: TreasureHunterImage,
-      title: "Treasure Hunter",
+      title: "Treasure Hunters",
       text: "Treasure Hunters is a game similar to Super Mario. Players can practice their orientation, focus, and observation skills while playing. It is suitable for children aged 7-11, as well as older players.",
       url: "treasurehunters",
       tags: ["JavaScript", "HTML", "CSS", "Platform game"],
@@ -204,7 +204,7 @@ function Projects() {
                     component="img"
                     image={item.imagePath}
                     alt={item.title}
-                    sx={{ height: 200, objectFit: "stretch" }}
+                    sx={{ height: 200, objectFit: "cover" }}
                   />
                 </Link>
                 <CardContent

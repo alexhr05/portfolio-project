@@ -15,7 +15,7 @@ function TreasureHuntersPage() {
       heroImage={TreasureHuntersLogo}
       dateRange="October 2019 - April 2020"
       heroImageOrientation="portrait"
-      achievement="Become 7th in the national round of NOIT 2020"
+      achievement="Placed 7th in the national round of NOIT 2020"
       liveDemoUrl="https://juniorwebapp.com/treasurehunters/"
       sourceCodeUrl="https://github.com/alexhr05/TreasureHunters"
       overview={[
