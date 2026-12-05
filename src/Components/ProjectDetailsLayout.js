@@ -12,7 +12,6 @@ import CodeOutlinedIcon from "@mui/icons-material/CodeOutlined";
 import EmojiEventsOutlinedIcon from "@mui/icons-material/EmojiEventsOutlined";
 import CalendarMonthOutlinedIcon from "@mui/icons-material/CalendarMonthOutlined";
 import ScheduleOutlinedIcon from "@mui/icons-material/ScheduleOutlined";
-import Menu from "../Pages/Menu.js";
 
 const panelSx = {
   p: { xs: 2, sm: 2.5 },
@@ -45,9 +44,8 @@ function ProjectDetailsLayout({
 
 
   return ( 
-  <Box sx={{ minHeight: "100vh", bgcolor: "rgb(248, 250, 252)" }}>
-    <Menu />
-    <Box component="main"
+  <Box sx={{ flexGrow: 1, bgcolor: "rgb(248, 250, 252)", pb: 5 }}>
+    <Box
             sx={{
           width: "100%",
           maxWidth: 1200,
@@ -391,27 +389,6 @@ function ProjectDetailsLayout({
           </Paper>
         )}
 
-    </Box>
-    <Box
-      component="footer"
-      sx={{
-        width: "100%",
-        minHeight: 96,
-        boxSizing: "border-box",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        textAlign: "center",
-        px: 2,
-        py: 5,
-        mt: 5,
-        color: "rgb(148, 163, 184)",
-        backgroundColor: "rgb(17, 24, 39)",
-      }}
-    >
-      <Typography sx={{ fontSize: { xs: 12, sm: 14 }, lineHeight: 1.6 }}>
-        © {new Date().getFullYear()} Alex Hristov. All rights reserved.
-      </Typography>
     </Box>
   </Box>);
 }

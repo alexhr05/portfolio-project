@@ -27,7 +27,6 @@ import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemFor
 import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.webp";
 import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.webp";
 
-import Menu from "./Menu.js";
 import { Link, useSearchParams } from "react-router-dom";
 
 function Projects() {
@@ -168,9 +167,9 @@ function Projects() {
         width: "100%",
         display: "flex",
         flexDirection: "column",
+        pb: 5,
       }}
     >
-      <Menu />
       <Box
         sx={{
           width: "100%",
@@ -299,27 +298,6 @@ function Projects() {
             onChange={(_, newPage) => changePage(newPage)}
           />
         </Box>
-      </Box>
-      <Box
-        component="footer"
-        sx={{
-          width: "100%",
-          minHeight: 96,
-          boxSizing: "border-box",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          textAlign: "center",
-          px: 2,
-          py: 5,
-          mt: 5,
-          color: "rgb(148, 163, 184)",
-          backgroundColor: "rgb(17, 24, 39)",
-        }}
-      >
-        <Typography sx={{ fontSize: { xs: 12, sm: 14 }, lineHeight: 1.6 }}>
-          © {new Date().getFullYear()} Alex Hristov. All rights reserved.
-        </Typography>
       </Box>
     </Box>
   );

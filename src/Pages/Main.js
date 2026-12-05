@@ -25,7 +25,6 @@ import SettingsOutlinedIcon from "@mui/icons-material/SettingsOutlined";
 import AutoAwesomeOutlinedIcon from "@mui/icons-material/AutoAwesomeOutlined";
 import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
-import Menu from "./Menu.js";
 import { Link as RouterLink } from "react-router-dom";
 
 function Main() {
@@ -132,11 +131,10 @@ function Main() {
         display: "flex",
         flexDirection: "column",
         bgcolor: "rgb(255, 255, 255)",
-        minHeight: "100vh",
+        flexGrow: 1,
+        pb: 5,
       }}
     >
-      <Menu />
-
       <Box
         sx={{
           mx: { xs: 2, sm: 4, md: "15%", lg: "18%", xl: "20%" },
@@ -560,28 +558,6 @@ function Main() {
             ))}
           </Box>
         </Box>
-      </Box>
-
-      <Box
-        component="footer"
-        sx={{
-          width: "100%",
-          minHeight: 96,
-          boxSizing: "border-box",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          textAlign: "center",
-          px: 2,
-          py: 5,
-          mt: 5,
-          color: "rgb(148, 163, 184)",
-          backgroundColor: "rgb(17, 24, 39)",
-        }}
-      >
-        <Typography sx={{ fontSize: { xs: 12, sm: 14 }, lineHeight: 1.6 }}>
-          © {new Date().getFullYear()} Alex Hristov. All rights reserved.
-        </Typography>
       </Box>
     </Box>
   );

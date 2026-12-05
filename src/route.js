@@ -21,7 +21,12 @@ import NotFoundPage from "./Pages/NotFoundPage";
 const routes = [
   {
     element: <RootLayout />,
-    errorElement: <NotFoundPage />,
+    // On a crash the router replaces RootLayout, so the error page gets its own frame.
+    errorElement: (
+      <RootLayout>
+        <NotFoundPage />
+      </RootLayout>
+    ),
     children: [
       {
         path: "/",

@@ -2,7 +2,6 @@ import * as React from "react";
 import AppBar from "@mui/material/AppBar";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
-import CssBaseline from "@mui/material/CssBaseline";
 import Drawer from "@mui/material/Drawer";
 import IconButton from "@mui/material/IconButton";
 import List from "@mui/material/List";
@@ -34,7 +33,6 @@ function Menu() {
 
   return (
     <Box component="header">
-      <CssBaseline />
       <AppBar
         component="nav"
         aria-label="Main navigation"
