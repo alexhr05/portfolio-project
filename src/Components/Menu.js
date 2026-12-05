@@ -11,6 +11,7 @@ import ListItemText from "@mui/material/ListItemText";
 import Toolbar from "@mui/material/Toolbar";
 import Typography from "@mui/material/Typography";
 import useMediaQuery from "@mui/material/useMediaQuery";
+import { useTheme } from "@mui/material/styles";
 import MenuIcon from "@mui/icons-material/Menu";
 import CloseIcon from "@mui/icons-material/Close";
 import { NavLink } from "react-router-dom";
@@ -35,7 +36,10 @@ function Menu() {
   // The drawer is hidden with CSS from the "sm" breakpoint up, but an open
   // drawer still locks page scrolling. Close it when the screen gets wide
   // enough (e.g. a phone rotated to landscape) so the page never freezes.
-  const isWideScreen = useMediaQuery((theme) => theme.breakpoints.up("sm"));
+  // useTheme() falls back to MUI's default theme, so this also works when
+  // Menu is rendered without a ThemeProvider (e.g. in tests).
+  const theme = useTheme();
+  const isWideScreen = useMediaQuery(theme.breakpoints.up("sm"));
   React.useEffect(() => {
     if (isWideScreen) {
       setMobileOpen(false);

@@ -276,17 +276,17 @@ function Main() {
               width: "100%",
             }}
           >
-            <Typography
-              sx={{
-                fontSize: { xs: 18, sm: 20, md: 22, lg: 25, xl: 28 },
-                fontWeight: "bold",
-              }}
-            >
-              <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
-                <PersonOutlineIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 22 }} />
-                <span>Who I Am</span>
-              </Box>
-            </Typography>
+            <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
+              <PersonOutlineIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 22 }} />
+              <Typography
+                sx={{
+                  fontSize: { xs: 18, sm: 20, md: 22, lg: 25, xl: 28 },
+                  fontWeight: "bold",
+                }}
+              >
+                Who I Am
+              </Typography>
+            </Box>
             <Typography
               sx={{
                 mt: 3,
