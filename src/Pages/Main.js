@@ -275,16 +275,16 @@ function Main() {
             bgcolor: "rgb(255, 255, 255)",
             boxShadow: 1,
             display: "flex",
-            flexDirection: "row",
+            flexDirection: { xs: "column", md: "row" },
           }}
         >
           <Box
             sx={{
-              mt: 3,
+              mt: { xs: 1, md: 3 },
               display: "flex",
               flexDirection: "column",
               p: 3,
-              pl: 5,
+              pl: { xs: 3, md: 5 },
               width: "100%",
             }}
           >
@@ -302,7 +302,7 @@ function Main() {
             <Typography
               sx={{
                 mt: 3,
-                fontSize: { xs: 12, sm: 14, md: 16, lg: 18, xl: 20 },
+                fontSize: { xs: 15, sm: 16, md: 16, lg: 18, xl: 20 },
               }}
             >
               Hello! I'm Alex Hristov, a software developer and computer science
@@ -312,7 +312,7 @@ function Main() {
             <Typography
               sx={{
                 mt: 3,
-                fontSize: { xs: 12, sm: 14, md: 16, lg: 18, xl: 20 },
+                fontSize: { xs: 15, sm: 16, md: 16, lg: 18, xl: 20 },
                 lineHeight: 1.75,
                 
               }}
@@ -324,7 +324,7 @@ function Main() {
             <Typography
               sx={{
                 mt: 3,
-                fontSize: { xs: 12, sm: 14, md: 16, lg: 18, xl: 20 },
+                fontSize: { xs: 15, sm: 16, md: 16, lg: 18, xl: 20 },
                 lineHeight: 1.75,
               }}
             >
