@@ -16,7 +16,7 @@ function TreasureHuntersPage() {
       dateRange="October 2019 - April 2020"
       heroImageOrientation="portrait"
       achievement="NOIT 2020 – 7th place in the national round"
-      liveDemoUrl="http://juniorwebapp.com/treasurehunters/"
+      liveDemoUrl="https://juniorwebapp.com/treasurehunters/"
       sourceCodeUrl="https://github.com/alexhr05/TreasureHunters"
       overview={[
         "Treasure Hunters is a 2D platform game inspired by games like Super Mario. I developed it with a classmate: I worked on the game logic, while my classmate focused on the design. The project reached the national round of NOIT in Sofia in 2020.",
