@@ -1,3 +1,4 @@
+import RootLayout from "./Components/RootLayout";
 import Projects from "./Pages/Projects";
 import Main from "./Pages/Main";
 import AIModelMakerPage from "./Pages/AIModelMakerPage";
@@ -18,80 +19,85 @@ import UniversityCoursesManagementSystemPage from "./Pages/UniversityCoursesMana
 
 const routes = [
   {
-    path: "/",
-    element: <Main />,
-  },
-  {
-    path: "/main",
-    element: <Main />,
-  },
-
-  {
-    path: "/projects",
+    element: <RootLayout />,
     children: [
       {
-        path: "",
-        element: <Projects />,
+        path: "/",
+        element: <Main />,
       },
       {
-        path: "aimodelmaker",
-        element: <AIModelMakerPage />,
+        path: "/main",
+        element: <Main />,
       },
+
       {
-        path: "personalinformationapp",
-        element: <PersonalInformationCredentialsPage />,
-      },
-      {
-        path: "blindhelper",
-        element: <BlindHelperPage />,
-      },
-      {
-        path: "banksaas",
-        element: <BankSAASPage />,
-      },
-      {
-        path: "awesomecargame",
-        element: <AwesomeCarGamePage />,
-      },
-      {
-        path: "multiplayercargame",
-        element: <MultiplayerCarGamePage />,
-      },
-      {
-        path: "planeshootergame",
-        element: <PlaneShooterGamePage />,
-      },
-      {
-        path: "interactiveelectronics",
-        element: <InteractiveElectronicsPage />,
-      },
-      {
-        path: "safeentrance",
-        element: <SafeEntrancePage />,
-      },
-      {
-        path: "treasurehunters",
-        element: <TreasureHuntersPage />,
-      },
-      {
-        path: "restaurantmanagementsystem",
-        element: <RestaruantManagementSystemPage />,
-      },
-      {
-        path: "cinemamanagementsystem",
-        element: <CinemaManagementSystemPage />,
-      },
-      {
-        path: "smartdevicesmanagementsystem",
-        element: <SmartDevicesManagementSystemPage />,
-      },
-      {
-        path: "neuralweather",
-        element: <NeuralWeatherPage />,
-      },
-      {
-        path: "unicoursesmanagementsystem",
-        element: <UniversityCoursesManagementSystemPage />,
+        path: "/projects",
+        children: [
+          {
+            path: "",
+            element: <Projects />,
+          },
+          {
+            path: "aimodelmaker",
+            element: <AIModelMakerPage />,
+          },
+          {
+            path: "personalinformationapp",
+            element: <PersonalInformationCredentialsPage />,
+          },
+          {
+            path: "blindhelper",
+            element: <BlindHelperPage />,
+          },
+          {
+            path: "banksaas",
+            element: <BankSAASPage />,
+          },
+          {
+            path: "awesomecargame",
+            element: <AwesomeCarGamePage />,
+          },
+          {
+            path: "multiplayercargame",
+            element: <MultiplayerCarGamePage />,
+          },
+          {
+            path: "planeshootergame",
+            element: <PlaneShooterGamePage />,
+          },
+          {
+            path: "interactiveelectronics",
+            element: <InteractiveElectronicsPage />,
+          },
+          {
+            path: "safeentrance",
+            element: <SafeEntrancePage />,
+          },
+          {
+            path: "treasurehunters",
+            element: <TreasureHuntersPage />,
+          },
+          {
+            path: "restaurantmanagementsystem",
+            element: <RestaruantManagementSystemPage />,
+          },
+          {
+            path: "cinemamanagementsystem",
+            element: <CinemaManagementSystemPage />,
+          },
+          {
+            path: "smartdevicesmanagementsystem",
+            element: <SmartDevicesManagementSystemPage />,
+          },
+          {
+            path: "neuralweather",
+            element: <NeuralWeatherPage />,
+          },
+          {
+            path: "unicoursesmanagementsystem",
+            element: <UniversityCoursesManagementSystemPage />,
+          },
+        ],
       },
     ],
   },
