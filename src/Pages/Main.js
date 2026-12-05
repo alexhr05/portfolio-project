@@ -103,7 +103,6 @@ function Main() {
       ],
     },
   ];
-  const today = new Date();
   const journeyEntries = [
     {
       date: "February - June 2026",
@@ -346,10 +345,6 @@ function Main() {
                   <BoltOutlinedIcon sx={{ color: "rgb(37, 99, 235)" }} />
                   <Typography sx={{ fontSize: 20, fontWeight: 700 }}>Quick Facts</Typography>
                 </Box>
-                <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14, mb: 1 }}>
-                  <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Age</Box>
-                  {today.getFullYear() - 2005}
-                </Typography>
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14, mb: 1 }}>
                   <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Location</Box>
                   Bulgaria
