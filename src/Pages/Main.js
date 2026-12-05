@@ -10,6 +10,7 @@ import {
   CardMedia,
   Button,
   IconButton,
+  Link,
 } from "@mui/material";
 import IntroductionImage from "../Images/programmingLanguages.jpg";
 import TreasureHunterImage from "../Images/treasureHunters.png";
@@ -354,7 +355,13 @@ function Main() {
                 </Typography>
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14, mb: 1, wordBreak: "break-word" }}>
                   <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Email</Box>
-                  alexhr05@gmail.com
+                  <Link
+                    href="mailto:alexhr05@gmail.com"
+                    underline="hover"
+                    sx={{ color: "rgb(37, 99, 235)", fontWeight: 500 }}
+                  >
+                    alexhr05@gmail.com
+                  </Link>
                 </Typography>
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14 }}>
                   <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Languages</Box>
