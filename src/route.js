@@ -16,10 +16,12 @@ import CinemaManagementSystemPage from "./Pages/CinemaManagementSystemPage";
 import SmartDevicesManagementSystemPage from "./Pages/SmartDevicesManagementSystemPage";
 import NeuralWeatherPage from "./Pages/NeuralWeatherPage";
 import UniversityCoursesManagementSystemPage from "./Pages/UniversityCoursesManagementSystemPage";
+import NotFoundPage from "./Pages/NotFoundPage";
 
 const routes = [
   {
     element: <RootLayout />,
+    errorElement: <NotFoundPage />,
     children: [
       {
         path: "/",
@@ -98,6 +100,10 @@ const routes = [
             element: <UniversityCoursesManagementSystemPage />,
           },
         ],
+      },
+      {
+        path: "*",
+        element: <NotFoundPage />,
       },
     ],
   },
