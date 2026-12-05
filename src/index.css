@@ -5,7 +5,8 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: 'rgb(230, 230, 230)';
+  /* Same color as the MUI theme in index.js; shown while the app is loading. */
+  background-color: rgb(245, 246, 248);
 }
 
 code {
