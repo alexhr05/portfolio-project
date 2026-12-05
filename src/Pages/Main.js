@@ -113,7 +113,6 @@ function Main() {
         "Customized an investor portal on a ready-made platform using HTML, CSS and JavaScript. Designed layouts, tables, media embeds and other interface features.",
         "Worked directly with the client to turn requests into functional software solutions.",
       ],
-      isCurrent: true,
     },
      {
       date: "November 2025 - March 2026",
@@ -124,7 +123,6 @@ function Main() {
         "Practiced the skill of project management skills by documenting my work step by step in GitHub.Gained experience in working with a mentor and receiving feedback on my work",    
         "Gained experience in presenting project to an audience of 50-60 people and answering questions about the project.",
       ],
-      isCurrent: false,
     },
     {
       date: "July - September 2023",
@@ -135,7 +133,6 @@ function Main() {
         "Worked in a small team, but close-knit team",    
         "Gained practical experience by contributing to software development tasks during an internship.",
       ],
-      isCurrent: false,
     },
   ];
 
@@ -436,7 +433,8 @@ function Main() {
                     flexShrink: 0,
  
                     borderRadius: "50%",
-                    bgcolor: entry.isCurrent
+                    // Blue dot only for ongoing roles, i.e. dates like "February 2026 - Present".
+                    bgcolor: /present/i.test(entry.date)
                       ? "rgb(37, 99, 235)"
                       : "rgb(203, 213, 225)",
                     border: "2px solid white",
