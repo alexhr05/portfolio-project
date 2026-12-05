@@ -230,7 +230,11 @@ function Main() {
               {icons.map((icon) => (
                 <IconButton
                   key={icon.url}
-                  aria-label={icon.label}
+                  component="a"
+                  href={icon.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${icon.label} (opens in a new tab)`}
                   sx={{
                     bgcolor: "rgb(255, 255, 255)",
                     color: "rgb(25, 118, 210)",
@@ -238,7 +242,6 @@ function Main() {
                     width: { xs: 40, sm: 44, md: 48, lg: 52 },
                     height: { xs: 40, sm: 44, md: 48, lg: 52 },
                   }}
-                  onClick={() => window.open(icon.url)}
                 >
                   {icon.iconBut}
                 </IconButton>
