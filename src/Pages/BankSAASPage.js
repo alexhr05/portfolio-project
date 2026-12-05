@@ -11,11 +11,11 @@ import FilterAltOutlinedIcon from "@mui/icons-material/FilterAltOutlined";
 function BankSAASPage() {
   return (
     <ProjectDetailsLayout
-      title="Bank SAAS"
+      title="Bank SaaS"
       heroImage={BankSAASLoginPage}
       heroImageOrientation="portrait"
       overview={[
-        "Bank SAAS is a simplified banking application for keeping track of customer names, account balances, and credit information.",
+        "Bank SaaS is a simplified banking application for keeping track of customer names, account balances, and credit information.",
         "The application includes a loan repayment calculator. Users enter a loan amount, term, and interest rate to calculate the repayment amount. A client report also provides sorting and filtering options for the displayed financial data.",
       ]}
       technologies={[

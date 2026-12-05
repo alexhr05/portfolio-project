@@ -79,7 +79,7 @@ function Projects() {
       title: "Interactive Electronics",
       text: "I developed this project for NOIT, reached the national round, and placed in the top six. It is a self-learning website where users can develop their electronics skills.",
       url: "interactiveelectronics",
-      tags: ["Javascript", "PHP", "HTML", "CSS", "Electronics"],
+      tags: ["JavaScript", "PHP", "HTML", "CSS", "Electronics"],
     },
     {
       imagePath: SafeEntrance,
@@ -107,7 +107,7 @@ function Projects() {
       title: "Plane Shooter Game",
       text: "I made Plane Shooter Game in Grade 10 as an evolution of my previous project. It uses more advanced techniques, and the graphics are designed around aiming at targets.",
       url: "planeshootergame",
-      tags: ["Python", "PyGame"],
+      tags: ["Python", "Pygame"],
     },
     {
       imagePath: MultiplayerCarGame,
@@ -119,10 +119,10 @@ function Projects() {
   
     {
       imagePath: BankSAAS,
-      title: "Bank SAAS",
+      title: "Bank SaaS",
       text: "This application is similar to a simplified banking system. It stores user information, such as names and account balances.",
       url: "banksaas",
-      tags: ["Java", "SAAS"],
+      tags: ["Java", "SaaS"],
     },
     {
       imagePath: AwesomeCarGame,

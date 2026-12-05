@@ -116,12 +116,13 @@ function Main() {
     },
      {
       date: "November 2025 - March 2026",
-      title: "Mentorship program",
+      title: "Mentorship Program",
       organization: "SAP",
       description: [
-        "Learn more and exercise my skills in Java for android development.",
-        "Practiced the skill of project management skills by documenting my work step by step in GitHub.Gained experience in working with a mentor and receiving feedback on my work",    
-        "Gained experience in presenting project to an audience of 50-60 people and answering questions about the project.",
+        "Strengthened my Java skills for Android development.",
+        "Practiced project management by documenting my work step by step on GitHub.",
+        "Worked with a mentor and applied their feedback to improve my work.",    
+        "Presented my project to an audience of 60–70 people and answered their questions.",
       ],
     },
     {
@@ -129,8 +130,8 @@ function Main() {
       title: "Software Development Intern",
       organization: "Accedia",
       description: [
-        "Learn C# and a little .NET framework.",
-        "Worked in a small team, but close-knit team",    
+        "Learned C# and the basics of the .NET framework.",
+        "Worked in a small, close-knit team.",    
         "Gained practical experience by contributing to software development tasks during an internship.",
       ],
     },

@@ -21,7 +21,7 @@ function NeuralWeatherPage() {
       dateRange="April 2026 - June 2026"
       sourceCodeUrl="https://github.com/alexhr05/neural-weather"
       overview={[
-        "Neural Weather is an interactive temperature-prediction application for Bulgaria. It combines a browser-based map with neural network models trained on historical ERA5 weather data. I work together with a team of two colleagues to develop the application, which is built with Python, Keras, FastAPI.",
+        "Neural Weather is an interactive temperature-prediction application for Bulgaria. It combines a browser-based map with neural network models trained on historical ERA5 weather data. I developed the application together with two colleagues, using Python, Keras and FastAPI.",
         "An offline data pipeline downloads and formats regional ERA5 data, calculates statistical parameters, and trains Keras models. FastAPI loads the resulting models and exposes prediction endpoints, while the client renders the predicted temperature as a Leaflet map contour.",
       ]}
       technologies={[

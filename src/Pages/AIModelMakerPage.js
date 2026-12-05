@@ -12,7 +12,7 @@ function AIModelMakerPage() {
     <ProjectDetailsLayout
       title="AI Model Maker"
       heroImage={AIModelMaker}
-      achievement="НОИТ participation - 2024"
+      achievement="NOIT 2024 – participant"
       sourceCodeUrl="https://github.com/MihailDimitrov1235/ai-model-maker"
       overview={[
         "Today, we are witnessing a boom in information technology, data processing, and the use of artificial intelligence (AI), which are becoming key elements in improving a wide variety of processes. Driven by the unlimited potential of technology, the idea of applications that not only process data but also automate the creation of AI models is an important and innovative element in the development of the software industry.",
@@ -47,10 +47,10 @@ function AIModelMakerPage() {
         },
       ]}
       screenshots={[
-        { image: AIModelMaker, caption: "Начална страница" },
+        { image: AIModelMaker, caption: "Home page" },
         {
           image: AIModelMakerModelCharacteristics,
-          caption: "Страница с трениран модел",
+          caption: "Page with a trained model",
         },
       ]}
       dateRange={[

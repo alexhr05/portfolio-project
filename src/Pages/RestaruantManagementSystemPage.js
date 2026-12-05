@@ -11,7 +11,7 @@ function RestaruantManagementSystemPage() {
     <ProjectDetailsLayout
       title="Restaurant Management System"
       dateRange="December 2024 - January 2025"
-      duration="about 2-3 weeks"
+      duration="About 2–3 weeks"
       heroImage={RestaruantManagementSystemLogo}
       heroImageOrientation="portrait"
       sourceCodeUrl="https://github.com/alexhr05/restaurant-management-system"

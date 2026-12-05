@@ -13,7 +13,7 @@ function PersonalInformationCredentialsPage() {
       heroImageOrientation="portrait"
       sourceCodeUrl="https://github.com/alexhr05/personalI-information-app"
       overview={[
-        "In the mobile app, users can view the location where they registered, their username or email address, and the password for that location. Users can edit the existing information, and the changes will take effect after they are saved. In the Settings section, you can change your PIN, and you can also choose how to log in to the app—with a PIN, a fingerprint, both, or neither of these. Another feature users can use is to delete the entry or information for the location where they registered. The entire data stream is encrypted in a secure location on the phone, and no one has access to it or can decrypt it. Your data is safe, so there’s no need to worry.",
+        "In the mobile app, users can view the location where they registered, their username or email address, and the password for that location. Users can edit the existing information, and the changes will take effect after they are saved. In the Settings section, you can change your PIN, and you can also choose how to log in to the app—with a PIN, a fingerprint, both, or neither of these. Another feature users can use is to delete the entry or information for the location where they registered. All data is encrypted and stored only on the phone, so it never leaves the user’s device.",
         "The app is designed to protect a person's personal data by storing it directly on their phone. It allows users to record all their login information for various websites or apps in an easy and quick way.",
       ]}
       technologies={[

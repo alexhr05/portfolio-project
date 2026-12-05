@@ -18,7 +18,7 @@ function SafeEntrancePage() {
       duration="5 months"
       heroImage={SafeEntranceLogo}
       heroImageOrientation="portrait"
-      achievement="Reached the regional round of NOIT 2021"
+      achievement="NOIT 2021 – reached the regional round"
       liveDemoUrl="http://juniorwebapp.com/safeentrance.biz/"
       sourceCodeUrl="https://github.com/alexhr05/SafeEntrance"
       overview={[

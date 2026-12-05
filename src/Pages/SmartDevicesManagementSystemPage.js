@@ -13,11 +13,11 @@ function SmartDevicesManagementSystemPage() {
   return (
     <ProjectDetailsLayout
       title="Smart Devices Management System"
-      dateRange="December 2025 - Marh 2026"
-      duration="about 3 months"
+      dateRange="December 2025 - March 2026"
+      duration="About 3 months"
       heroImage={ SmartDevicesManagementSystemMainPage }
       heroImageOrientation="portrait"
-      achievement="Presented at the large crowd (60-70 people)"
+      achievement="Presented to an audience of 60–70 people"
       sourceCodeUrl="https://github.com/alexhr05/smart-devices-management-system"
       overview={[
         "The Smart Devices Management System is a mobile application for remotely controlling and monitoring connected smart devices. It provides an overview of all devices, their locations, current states, recent activity, and network information. Users can turn devices on or off and configure automated power schedules from an intuitive Android interface.",
