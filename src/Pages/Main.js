@@ -1,33 +1,22 @@
 import React from "react";
-import logo from "../logo.svg";
 import {
   Box,
   Typography,
-  alpha,
   Card,
   CardContent,
-  CardActions,
   CardMedia,
   Button,
   IconButton,
   Link,
 } from "@mui/material";
-import IntroductionImage from "../Images/programmingLanguages.jpg";
-import TreasureHunterImage from "../Images/treasureHunters.png";
-import SafeEntrance from "../Images/SafeEntranceHomePage.png";
-import FamousBulgarianPeople from "../Images/FamousBulgarianPeople.png";
-import InteractiveElectronics from "../Images/InteractiveElectronics.png";
-import BlindHelper from "../Images/blindHelperScreenShot.jpg";
 import Me from "../Images/aboutMe.png";
 
-import "../index.css";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import FacebookIcon from "@mui/icons-material/Facebook";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import PersonOutlineIcon from "@mui/icons-material/PersonOutline";
 import BoltOutlinedIcon from "@mui/icons-material/BoltOutlined";
-import MailOutlineIcon from "@mui/icons-material/MailOutline";
 import WorkOutlineIcon from "@mui/icons-material/WorkOutline";
 import InsightsOutlinedIcon from "@mui/icons-material/InsightsOutlined";
 import DesktopWindowsOutlinedIcon from "@mui/icons-material/DesktopWindowsOutlined";
