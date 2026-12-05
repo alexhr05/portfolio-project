@@ -2,7 +2,7 @@ import React from "react";
 import { Box, Button, CardMedia, Typography, Paper,
   Stack
  } from "@mui/material";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink, useLocation } from "react-router-dom";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import ArticleOutlinedIcon from "@mui/icons-material/ArticleOutlined";
 import GitHubIcon from "@mui/icons-material/GitHub";
@@ -39,6 +39,9 @@ function ProjectDetailsLayout({
   backTo = "/projects",
 }) {
   const overviewParagraphs = Array.isArray(overview) ? overview : [overview];
+  // When opened from the projects list, go back to the same list page (e.g. ?page=2).
+  const location = useLocation();
+  const backLink = location.state?.from ?? backTo;
 
 
   return ( 
@@ -55,7 +58,7 @@ function ProjectDetailsLayout({
         >
           <Button
             component={RouterLink}
-            to={backTo}
+            to={backLink}
             startIcon={<ArrowBackIcon />}
             sx={{
               mb: 1.5,

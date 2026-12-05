@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import {
   Box,
   Typography,
@@ -28,7 +28,7 @@ import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
 import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.png";
 
 import Menu from "./Menu.js";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 
 function Projects() {
   const items = [
@@ -141,13 +141,26 @@ function Projects() {
   ];
 
   const pageSize = 6;
-  const [currentPage, setCurrentPage] = useState(1);
   const totalPages = Math.ceil(items.length / pageSize);
+
+  // The current page lives in the URL (?page=2), so it survives reloads,
+  // shared links and coming back from a project's details page.
+  const [searchParams, setSearchParams] = useSearchParams();
+  const requestedPage = Number(searchParams.get("page"));
+  const currentPage =
+    Number.isInteger(requestedPage) && requestedPage >= 1 && requestedPage <= totalPages
+      ? requestedPage
+      : 1;
+  const changePage = (newPage) =>
+    setSearchParams(newPage === 1 ? {} : { page: String(newPage) });
+
   const startIndex = (currentPage - 1) * pageSize;
   const endIndex = startIndex + pageSize;
 
   const currentItems = items.slice(startIndex, endIndex);
   const projectPath = (url) => `/projects/${url}`;
+  // Passed to the details page so "Back to Projects" returns to this page.
+  const listUrl = currentPage === 1 ? "/projects" : `/projects?page=${currentPage}`;
 
   return (
     <Box
@@ -197,6 +210,7 @@ function Projects() {
               >
                 <Link
                   to={projectPath(item.url)}
+                  state={{ from: listUrl }}
                   aria-label={`View ${item.title} details`}
                   style={{ display: "block", lineHeight: 0 }}
                 >
@@ -256,6 +270,7 @@ function Projects() {
                   <Button
                     component={Link}
                     to={projectPath(item.url)}
+                    state={{ from: listUrl }}
                     startIcon={<ArrowForwardIcon />}
                     sx={{
                       mt: 1.5,
@@ -279,7 +294,7 @@ function Projects() {
             variant="outlined"
             count={totalPages}
             page={currentPage}
-            onChange={(_, newPage) => setCurrentPage(newPage)}
+            onChange={(_, newPage) => changePage(newPage)}
           />
         </Box>
       </Box>
