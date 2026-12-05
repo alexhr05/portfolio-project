@@ -32,11 +32,17 @@ function Menu() {
   const closeDrawer = () => setMobileOpen(false);
 
   return (
-    <Box component="header">
+    // The header itself is sticky: a sticky element only sticks inside its
+    // parent, so a sticky AppBar inside a header of the same height would
+    // scroll away with it.
+    <Box
+      component="header"
+      sx={{ position: "sticky", top: 0, zIndex: (theme) => theme.zIndex.appBar }}
+    >
       <AppBar
         component="nav"
         aria-label="Main navigation"
-        position="sticky"
+        position="static"
         sx={{ background: "#1457e8" }}
       >
         <Toolbar>
