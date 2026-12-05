@@ -11,21 +11,21 @@ import {
   Chip,
 } from "@mui/material";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
-import TreasureHunterImage from "../Images/treasureHunters.png";
-import SafeEntrance from "../Images/SafeEntranceMain.PNG";
-import InteractiveElectronics from "../Images/InteractiveElectronics.png";
-import BlindHelper from "../Images/blindHelperScreenShot.jpg";
-import AIModelMaker from "../Images/AIModelMaker_2.PNG";
-import PersonalInformationAppPic from "../Images/PersonalInformationAppPic.png";
-import PlaneShooterGame from "../Images/planeShooterGameMiddlePart.png";
-import MultiplayerCarGame from "../Images/multiplayerCarGame.PNG";
-import AwesomeCarGame from "../Images/AwesomeCarGame.PNG";
-import BankSAAS from "../Images/BankSAASLoginPage.PNG";
-import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.png";
-import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.png";
-import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemForProjectPage.jpg";
-import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.jpg";
-import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.png";
+import TreasureHunterImage from "../Images/treasureHunters.webp";
+import SafeEntrance from "../Images/SafeEntranceMain.webp";
+import InteractiveElectronics from "../Images/InteractiveElectronics.webp";
+import BlindHelper from "../Images/blindHelperScreenShot.webp";
+import AIModelMaker from "../Images/AIModelMaker_2.webp";
+import PersonalInformationAppPic from "../Images/PersonalInformationAppPic.webp";
+import PlaneShooterGame from "../Images/planeShooterGameMiddlePart.webp";
+import MultiplayerCarGame from "../Images/multiplayerCarGame.webp";
+import AwesomeCarGame from "../Images/AwesomeCarGame.webp";
+import BankSAAS from "../Images/BankSAASLoginPage.webp";
+import RestaurantManagementSystem from "../Images/RestaruantManagementSystemWelcomeTitle.webp";
+import CinemaManagementSystem from "../Images/CinemaManagementSystemDefaultUserCommands.webp";
+import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemForProjectPage.webp";
+import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.webp";
+import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.webp";
 
 import Menu from "./Menu.js";
 import { Link, useSearchParams } from "react-router-dom";
@@ -191,7 +191,7 @@ function Projects() {
       </Box>
       <Box sx={{ display: "flex", flexDirection: "column", mx: { xs: 2, sm: 4, md: 8 }, my: 5 }}>
         <Grid container spacing={3} alignItems="stretch">
-          {currentItems.map((item) => (
+          {currentItems.map((item, index) => (
             <Grid item xs={12} sm={6} md={4} key={item.url} sx={{ display: "flex" }}>
               <Card
                 sx={{
@@ -218,6 +218,8 @@ function Projects() {
                     component="img"
                     image={item.imagePath}
                     alt={item.title}
+                    // First row is visible immediately; load the rest when scrolled near.
+                    loading={index < 3 ? "eager" : "lazy"}
                     sx={{ height: 200, objectFit: "cover" }}
                   />
                 </Link>

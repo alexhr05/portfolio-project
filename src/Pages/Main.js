@@ -9,7 +9,7 @@ import {
   IconButton,
   Link,
 } from "@mui/material";
-import Me from "../Images/aboutMe.png";
+import Me from "../Images/aboutMe.webp";
 
 import InstagramIcon from "@mui/icons-material/Instagram";
 import FacebookIcon from "@mui/icons-material/Facebook";

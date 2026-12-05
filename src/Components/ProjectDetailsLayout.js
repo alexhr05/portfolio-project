@@ -371,6 +371,7 @@ function ProjectDetailsLayout({
                     component="img"
                     image={screenshot.image}
                     alt={screenshot.caption}
+                    loading="lazy"
                     sx={{
                       display: "block",
                       width:

@@ -1,8 +1,8 @@
 import React from "react";
 
-import InteractiveElectronicsHomePage from "../Images/InteractiveelectronicsHomePage.png";
-import InteractiveElectronicsExercisePage from "../Images/InteractiveElectronicsExercisePage.PNG";
-import InteractiveElectronicsLogo from "../Images/logoInteractiveElectronics.png";
+import InteractiveElectronicsHomePage from "../Images/InteractiveElectronics.webp";
+import InteractiveElectronicsExercisePage from "../Images/InteractiveElectronicsExercisePage.webp";
+import InteractiveElectronicsLogo from "../Images/logoInteractiveElectronics.webp";
 import JavaScriptLogo from "../Images/JavaScript.svg";
 import PHPLogo from "../Images/PHP.svg";
 import HTMLLogo from "../Images/HTML.svg";
