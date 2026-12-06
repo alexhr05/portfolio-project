@@ -58,7 +58,7 @@ function Projects() {
     {
       imagePath: BlindHelper,
       title: "Blind Helper",
-      text: "I developed this project with a friend for NOIT. We reached the national round and placed in the top three in general ranking and first in the category. It is a mobile app for people with visual impairments that tells them what is in front of them.",
+      text: "I developed this project with a friend for NOIT. We reached the national round, placing 3rd overall and 1st in our category. It is a mobile app for people with visual impairments that tells them what is in front of them.",
       url: "blindhelper",
       tags: ["Accessibility", "Mobile app", "Java"],
     },

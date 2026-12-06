@@ -11,6 +11,9 @@ function UniversityCoursesManagementSystemPage() {
     <ProjectDetailsLayout
       title="University Courses Management System"
       heroImage={UniversityCoursesManagementSystemMainPage}
+      sourceCodeUrl="https://github.com/alexhr05/uni-courses-management-system"
+      dateRange="May 2025 - June 2025"
+      duration="About 1 month"
       overview={[
         "The University Courses Management System is a C++ command-line application for managing university courses and users across student, instructor, and administrator roles.",
         "Students can register, browse and enroll in courses, submit assignments, check grades, and communicate with other users. Administrators can add students and instructors and manage user accounts through role-specific commands.",

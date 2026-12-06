@@ -11,6 +11,8 @@ function CinemaManagementSystemPage() {
     <ProjectDetailsLayout
       title="Cinema Management System"
       heroImage={CinemaManagementSystemLogo}
+      dateRange="May 2025 - June 2025"
+      duration="About 1 month"
       heroImageOrientation="portrait"
       sourceCodeUrl="https://github.com/alexhr05/cinema-management-system"
       overview={[

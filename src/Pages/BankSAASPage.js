@@ -14,6 +14,7 @@ function BankSAASPage() {
       title="Bank SaaS"
       heroImage={BankSAASLoginPage}
       heroImageOrientation="portrait"
+      sourceCodeUrl="https://github.com/alexhr05/bank-software-SAAS"
       overview={[
         "Bank SaaS is a simplified banking application for keeping track of customer names, account balances, and credit information.",
         "The application includes a loan repayment calculator. Users enter a loan amount, term, and interest rate to calculate the repayment amount. A client report also provides sorting and filtering options for the displayed financial data.",

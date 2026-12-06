@@ -14,6 +14,7 @@ function TreasureHuntersPage() {
       title="Treasure Hunters"
       heroImage={TreasureHuntersLogo}
       dateRange="October 2019 - April 2020"
+      duration="6 months"
       heroImageOrientation="portrait"
       achievement="NOIT 2020 – 7th place in the national round"
       liveDemoUrl="https://juniorwebapp.com/treasurehunters/"

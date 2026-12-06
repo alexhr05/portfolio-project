@@ -53,11 +53,8 @@ function AIModelMakerPage() {
           caption: "Page with a trained model",
         },
       ]}
-      dateRange={[
-        "November 2023 - March 2024",
-      ]}
-      duration={["5 months"]}
-
+      dateRange="November 2023 - March 2024"
+      duration="5 months"
     />
   );
 }

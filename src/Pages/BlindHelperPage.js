@@ -14,7 +14,7 @@ function BlindHelperPage() {
       title="Blind Helper"
       heroImage={BlindHelperLogo}
       heroImageOrientation="portrait"
-      achievement="NOIT 2023 – 3rd place in the national round"
+      achievement="NOIT 2023 – 3rd place overall, 1st in category (national round)"
       sourceCodeUrl="https://github.com/alexhr05/blind-helper"
       overview={[
         "My classmate and I worked on this project together, and with it we advanced to the national round of NOIT in Shumen in 2023, where we also became award winners at the competition. We created an app that uses a combination of voice commands and feedback to guide users to the location of specific objects, such as a car or a chair.",
