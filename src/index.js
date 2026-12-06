@@ -1,5 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+// Self-hosted Roboto (variable font: every weight from 100 to 900 in one file).
+import "@fontsource-variable/roboto";
 import "./index.css";
 
 import routes from "./route.js";
@@ -24,6 +26,9 @@ const router = createBrowserRouter(routes);
 // MUI's CssBaseline paints the page background from this theme value,
 // so the page color has to be set here (index.css alone gets overridden).
 const theme = createTheme({
+  typography: {
+    fontFamily: '"Roboto Variable", "Roboto", "Helvetica", "Arial", sans-serif',
+  },
   palette: {
     background: {
       default: "rgb(245, 246, 248)",
