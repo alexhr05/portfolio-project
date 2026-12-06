@@ -1,8 +1,8 @@
 // Smoke tests: open every page of the site and check the basics. Every test
 // also fails if React logs an error (invalid HTML nesting, missing keys...).
 // Run once with:  npm run test:once   (plain "npm test" starts watch mode)
-import { render, screen, cleanup } from "@testing-library/react";
-import { RouterProvider, createMemoryRouter } from "react-router-dom";
+import { render, screen, cleanup, fireEvent, waitFor } from "@testing-library/react";
+import { RouterProvider, createMemoryRouter } from "react-router";
 import routes from "./route";
 
 const projectPaths = routes[0].children
@@ -73,3 +73,26 @@ test.each(["/projects/does-not-exist", "/some/random/path"])(
     expect(document.title).toBe("Page not found | Alex Hristov");
   }
 );
+
+// Clicking through the site like a visitor (not just opening pages directly).
+test("navigating: projects page 2 -> project -> back to page 2 -> home", async () => {
+  const router = createMemoryRouter(routes, { initialEntries: ["/projects?page=2"] });
+  render(<RouterProvider router={router} />);
+  const h1 = () => screen.getByRole("heading", { level: 1 });
+
+  fireEvent.click(screen.getByRole("link", { name: "View Interactive Electronics details" }));
+  await waitFor(() => expect(h1()).toHaveTextContent("Interactive Electronics"));
+  expect(router.state.location.pathname).toBe("/projects/interactiveelectronics");
+  expect(document.title).toBe("Interactive Electronics | Alex Hristov");
+
+  // "Back to Projects" must return to page 2, not page 1.
+  fireEvent.click(screen.getByRole("link", { name: "Back to Projects" }));
+  await waitFor(() => expect(h1()).toHaveTextContent("Portfolio"));
+  expect(router.state.location.search).toBe("?page=2");
+  expect(screen.getByRole("heading", { level: 2, name: "Interactive Electronics" })).toBeInTheDocument();
+
+  fireEvent.click(screen.getByRole("link", { name: "Home" }));
+  await waitFor(() => expect(h1()).toHaveTextContent("Alex Hristov"));
+  expect(router.state.location.pathname).toBe("/");
+  expect(document.title).toBe("Alex Hristov | Software Developer Portfolio");
+});

@@ -1,6 +1,6 @@
 import React from "react";
 import { Box } from "@mui/material";
-import { Outlet, ScrollRestoration } from "react-router-dom";
+import { Outlet, ScrollRestoration } from "react-router";
 import Menu from "./Menu";
 import Footer from "./Footer";
 

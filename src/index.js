@@ -6,7 +6,9 @@ import "./index.css";
 
 import routes from "./route.js";
 
-import { RouterProvider, createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter } from "react-router";
+// React Router v7: the browser version of RouterProvider lives in "react-router/dom".
+import { RouterProvider } from "react-router/dom";
 import { ThemeProvider, createTheme } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
 

@@ -27,7 +27,7 @@ import SmartDevicesManagementSystem from "../Images/SmartHomeManagementSystemFor
 import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.webp";
 import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.webp";
 
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 function Projects() {

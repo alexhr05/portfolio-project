@@ -1,6 +1,6 @@
 import React from "react";
 import { Box, Button, Typography } from "@mui/material";
-import { Link as RouterLink, useRouteError } from "react-router-dom";
+import { Link as RouterLink, useRouteError } from "react-router";
 import HomeOutlinedIcon from "@mui/icons-material/HomeOutlined";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import useDocumentTitle from "../hooks/useDocumentTitle";

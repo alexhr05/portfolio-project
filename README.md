@@ -5,7 +5,7 @@ Personal portfolio website of Alex Hristov, software developer and computer scie
 ## Tech stack
 
 - [React 18](https://react.dev/) (Create React App)
-- [React Router 6](https://reactrouter.com/) for page navigation
+- [React Router 7](https://reactrouter.com/) for page navigation
 - [Material UI 6](https://mui.com/) for components and styling
 - [Express](https://expressjs.com/) for serving the production build (`server.js`)
 

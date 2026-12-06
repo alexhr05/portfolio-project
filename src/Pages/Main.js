@@ -25,7 +25,7 @@ import SettingsOutlinedIcon from "@mui/icons-material/SettingsOutlined";
 import AutoAwesomeOutlinedIcon from "@mui/icons-material/AutoAwesomeOutlined";
 import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 
 function Main() {
