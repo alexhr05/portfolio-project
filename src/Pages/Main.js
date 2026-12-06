@@ -31,10 +31,8 @@ import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 import { Link as RouterLink } from "react-router";
 import useDocumentTitle from "../hooks/useDocumentTitle";
 import { EMAIL, PROFILE_LINKS } from "../data/profile";
-
-// Shown in the hero. A test checks that it matches the number of project pages,
-// so update it when you add a project.
-const PROJECT_COUNT = 15;
+import { projects } from "../data/projects";
+import FeaturedProjects from "../Components/FeaturedProjects";
 
 const heroLinks = [
   { label: "GitHub", url: PROFILE_LINKS.github, Icon: GitHubIcon },
@@ -42,7 +40,7 @@ const heroLinks = [
 ];
 
 const highlights = [
-  { label: `${PROJECT_COUNT} projects`, Icon: FolderOpenOutlinedIcon },
+  { label: `${projects.length} projects`, Icon: FolderOpenOutlinedIcon },
   { label: "SAP Mentorship", Icon: SchoolOutlinedIcon },
   { label: "Accedia internship", Icon: WorkOutlineIcon },
   { label: "Freelance developer", Icon: CodeOutlinedIcon },
@@ -347,6 +345,7 @@ function Main() {
             </Box>
           </Box>
         </Box>
+        <FeaturedProjects />
         <Box
           sx={{
             bgcolor: "rgb(255, 255, 255)",

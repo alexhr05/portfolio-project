@@ -1,9 +1,10 @@
 // Smoke tests: open every page of the site and check the basics. Every test
 // also fails if React logs an error (invalid HTML nesting, missing keys...).
 // Run once with:  npm run test:once   (plain "npm test" starts watch mode)
-import { render, screen, cleanup, fireEvent, waitFor } from "@testing-library/react";
+import { render, screen, cleanup, fireEvent, waitFor, within } from "@testing-library/react";
 import { RouterProvider, createMemoryRouter } from "react-router";
 import routes from "./route";
+import { projects, featuredProjects } from "./data/projects";
 
 const projectPaths = routes[0].children
   .find((route) => route.path === "/projects")
@@ -43,9 +44,41 @@ test("there is a page for every project", () => {
   expect(projectPaths).toHaveLength(15);
 });
 
-test("the home page's project count matches the number of project pages", () => {
+// The Projects page and the home page both read src/data/projects.js.
+test("the project list and the project pages match one to one", () => {
+  const listed = projects.map((project) => `/projects/${project.url}`);
+  expect([...listed].sort()).toEqual([...projectPaths].sort());
+});
+
+test("the home page shows the number of projects", () => {
   renderPage("/");
   expect(screen.getByText(`${projectPaths.length} projects`)).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: `See all ${projectPaths.length} projects` })).toHaveAttribute(
+    "href",
+    "/projects"
+  );
+});
+
+test("each featured project links to its page", () => {
+  renderPage("/");
+  const section = screen.getByRole("region", { name: "Featured Projects" });
+  const cards = within(section).getAllByRole("article");
+  expect(cards).toHaveLength(featuredProjects.length);
+  featuredProjects.forEach((featured, i) => {
+    const link = within(cards[i]).getByRole("link");
+    expect(link).toHaveAttribute("href", `/projects/${featured.url}`);
+    expect(projectPaths).toContain(`/projects/${featured.url}`);
+  });
+});
+
+test("clicking a featured project opens it", async () => {
+  const router = createMemoryRouter(routes, { initialEntries: ["/"] });
+  render(<RouterProvider router={router} />);
+  fireEvent.click(screen.getByRole("link", { name: "Blind Helper" }));
+  await waitFor(() =>
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Blind Helper")
+  );
+  expect(router.state.location.pathname).toBe("/projects/blindhelper");
 });
 
 describe.each(pagePaths)("page %s", (path) => {
