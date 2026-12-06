@@ -46,12 +46,8 @@ function PersonalInformationCredentialsPage() {
             "The app stores the user's data locally in encrypted storage.",
         },
       ]}
+      // The home screen is already shown in full as the hero image above.
       screenshots={[
-        {
-          image: PersonalInformationCredentials,
-          caption: "Home screen",
-          orientation: "portrait",
-        },
         {
           image: PersonalInformationCredentialsLogoEditingPage,
           caption: "Credential editing screen",

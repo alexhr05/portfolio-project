@@ -3,6 +3,7 @@ import { Box, Button, CardMedia, Typography, Paper,
   Stack
  } from "@mui/material";
 import { Link as RouterLink, useLocation } from "react-router-dom";
+import useDocumentTitle from "../hooks/useDocumentTitle";
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import ArticleOutlinedIcon from "@mui/icons-material/ArticleOutlined";
 import GitHubIcon from "@mui/icons-material/GitHub";
@@ -41,6 +42,7 @@ function ProjectDetailsLayout({
   // When opened from the projects list, go back to the same list page (e.g. ?page=2).
   const location = useLocation();
   const backLink = location.state?.from ?? backTo;
+  useDocumentTitle(title);
 
 
   return ( 

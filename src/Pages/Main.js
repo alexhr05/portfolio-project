@@ -26,8 +26,11 @@ import AutoAwesomeOutlinedIcon from "@mui/icons-material/AutoAwesomeOutlined";
 import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
 import { Link as RouterLink } from "react-router-dom";
+import useDocumentTitle from "../hooks/useDocumentTitle";
 
 function Main() {
+  useDocumentTitle();
+
   const icons = [
     {
       label: "Instagram",

@@ -3,6 +3,7 @@ import { Box, Button, Typography } from "@mui/material";
 import { Link as RouterLink, useRouteError } from "react-router-dom";
 import HomeOutlinedIcon from "@mui/icons-material/HomeOutlined";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
+import useDocumentTitle from "../hooks/useDocumentTitle";
 
 // Shown for unknown URLs (the "*" route) and, as the router's errorElement,
 // when a page crashes. useRouteError() is only set in the crash case.
@@ -10,6 +11,7 @@ function NotFoundPage() {
   const error = useRouteError();
   // useRouteError() returns null (not undefined) on a normal page.
   const crashed = error != null && error.status !== 404;
+  useDocumentTitle(crashed ? "Something went wrong" : "Page not found");
 
   if (crashed) {
     console.error(error);

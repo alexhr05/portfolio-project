@@ -28,8 +28,11 @@ import neuralWeatherHotTemp from "../Images/NeuralWeatherHotTemp.webp";
 import UniversityCoursesManagementSystem from "../Images/UniversityCoursesManagementSystemAdminLogin.webp";
 
 import { Link, useSearchParams } from "react-router-dom";
+import useDocumentTitle from "../hooks/useDocumentTitle";
 
 function Projects() {
+  useDocumentTitle("Projects");
+
   const items = [
     {
       imagePath: neuralWeatherHotTemp,
