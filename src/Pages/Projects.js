@@ -65,7 +65,7 @@ function Projects() {
     {
       imagePath: AIModelMaker,
       title: "AI Model Maker",
-      text: "The app aims to provide an innovative and efficient tool for data processing and automated AI model creation. By using advanced data-processing algorithms and machine learning, it aims to make creating and training AI models easier.",
+      text: "A desktop app I built with a school friend for NOIT 2024. Users upload a dataset, train a neural network on it and use the model for predictions, all through a simple interface.",
       url: "aimodelmaker",
       tags: ["AI", "Data processing", "React", "Python"]
     },

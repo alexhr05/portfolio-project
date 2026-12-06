@@ -15,6 +15,7 @@ function AIModelMakerPage() {
       achievement="NOIT 2024 – participant"
       sourceCodeUrl="https://github.com/MihailDimitrov1235/ai-model-maker"
       overview={[
+        "I built this desktop app together with a school friend for NOIT 2024 (the repository is on his GitHub). My part was mainly the interface: the dataset pages for importing, labeling, browsing and filtering data, the Learning page, the home page, and the Bulgarian and English translations.",
         "Today, we are witnessing a boom in information technology, data processing, and the use of artificial intelligence (AI), which are becoming key elements in improving a wide variety of processes. Driven by the unlimited potential of technology, the idea of applications that not only process data but also automate the creation of AI models is an important and innovative element in the development of the software industry.",
         "The application can quickly and efficiently analyze large volumes of data. A neural network can then be trained to predict a result or a specific value based on the input information provided. The application is designed to be user-friendly, allowing users to easily navigate through the different functionalities and features. It provides a seamless experience for users to upload datasets, train models, and evaluate predictions.",
       ]}
