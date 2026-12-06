@@ -180,7 +180,7 @@ function Projects() {
           textAlign: "center",
         }}
       >
-        <Typography sx={{ fontSize: 36, mt: 6, fontWeight: "bold" }}>
+        <Typography component="h1" sx={{ fontSize: 36, mt: 6, fontWeight: "bold" }}>
           Portfolio
         </Typography>
         <Typography sx={{ fontSize: 20, mt: 3, mb: 8, px: 2 }}>

@@ -190,6 +190,7 @@ function Main() {
             }}
           >
             <Typography
+              component="h1"
               sx={{
                 fontSize: { xs: 28, sm: 36, md: 44, lg: 52, xl: 56 },
                 fontWeight: 700,
@@ -279,6 +280,7 @@ function Main() {
             <Box sx={{ display: "flex", alignItems: "center", gap: 1.5 }}>
               <PersonOutlineIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 22 }} />
               <Typography
+                component="h2"
                 sx={{
                   fontSize: { xs: 18, sm: 20, md: 22, lg: 25, xl: 28 },
                   fontWeight: "bold",
@@ -335,7 +337,7 @@ function Main() {
               <CardContent sx={{ p: 3 }}>
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, mb: 2 }}>
                   <BoltOutlinedIcon sx={{ color: "rgb(37, 99, 235)" }} />
-                  <Typography sx={{ fontSize: 20, fontWeight: 700 }}>Quick Facts</Typography>
+                  <Typography component="h3" sx={{ fontSize: 20, fontWeight: 700 }}>Quick Facts</Typography>
                 </Box>
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14, mb: 1 }}>
                   <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Location</Box>
@@ -359,7 +361,7 @@ function Main() {
             </Card>
             <Card sx={{ borderRadius: "18px", boxShadow: "0 8px 24px rgba(15, 23, 42, 0.08)" }}>
               <CardContent sx={{ p: 3 }}>
-                <Typography sx={{ fontSize: 20, fontWeight: 700, mb: 2 }}>Interests</Typography>
+                <Typography component="h3" sx={{ fontSize: 20, fontWeight: 700, mb: 2 }}>Interests</Typography>
                 <Box sx={{ display: "flex", flexWrap: "wrap", gap: 1 }}>
                   {["UI/UX Design", "Cloud Computing", "Web Accessibility", "Photography", "Hiking"].map((interest) => (
                     <Box
@@ -402,7 +404,7 @@ function Main() {
             >
               <WorkOutlineIcon sx={{ color: "rgb(37, 99, 235)" }} />
             </Box>
-            <Typography sx={{ fontSize: { xs: 20, sm: 22, md: 24 }, fontWeight: 700 }}>
+            <Typography component="h2" sx={{ fontSize: { xs: 20, sm: 22, md: 24 }, fontWeight: 700 }}>
               My Journey
             </Typography>
           </Box>
@@ -438,7 +440,7 @@ function Main() {
                   <Typography sx={{ color: "rgb(37, 99, 235)", fontSize: 14, fontWeight: 700 }}>
                     {entry.date}
                   </Typography>
-                  <Typography sx={{ mt: 0.75, fontSize: 18, fontWeight: 700 }}>
+                  <Typography component="h3" sx={{ mt: 0.75, fontSize: 18, fontWeight: 700 }}>
                     {entry.title}
                   </Typography>
                   {entry.organization && (
@@ -500,7 +502,7 @@ function Main() {
             >
               <InsightsOutlinedIcon sx={{ color: "rgb(37, 99, 235)" }} />
             </Box>
-            <Typography sx={{ fontSize: { xs: 20, sm: 22 }, fontWeight: 700 }}>
+            <Typography component="h2" sx={{ fontSize: { xs: 20, sm: 22 }, fontWeight: 700 }}>
               Skills &amp; Expertise
             </Typography>
           </Box>
@@ -520,7 +522,7 @@ function Main() {
               <Box key={category.title}>
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 2 }}>
                   {category.icon}
-                  <Typography sx={{ fontWeight: 700 }}>{category.title}</Typography>
+                  <Typography component="h3" sx={{ fontWeight: 700 }}>{category.title}</Typography>
                 </Box>
                 {category.skills.map((skill) => (
                   <Box key={skill.name} sx={{ mb: 2 }}>
