@@ -1,6 +1,6 @@
 // Smoke tests: open every page of the site and check the basics. Every test
 // also fails if React logs an error (invalid HTML nesting, missing keys...).
-// Run once with:  CI=true npm test   (plain "npm test" starts watch mode)
+// Run once with:  npm run test:once   (plain "npm test" starts watch mode)
 import { render, screen, cleanup } from "@testing-library/react";
 import { RouterProvider, createMemoryRouter } from "react-router-dom";
 import routes from "./route";
