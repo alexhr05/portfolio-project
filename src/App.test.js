@@ -43,6 +43,11 @@ test("there is a page for every project", () => {
   expect(projectPaths).toHaveLength(15);
 });
 
+test("the home page's project count matches the number of project pages", () => {
+  renderPage("/");
+  expect(screen.getByText(`${projectPaths.length} projects`)).toBeInTheDocument();
+});
+
 describe.each(pagePaths)("page %s", (path) => {
   test("renders without crashing", () => {
     renderPage(path);

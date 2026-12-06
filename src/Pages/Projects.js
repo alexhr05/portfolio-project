@@ -67,7 +67,7 @@ function Projects() {
       title: "AI Model Maker",
       text: "A desktop app I built with a school friend for NOIT 2024. Users upload a dataset, train a neural network on it and use the model for predictions, all through a simple interface.",
       url: "aimodelmaker",
-      tags: ["AI", "Data processing", "React", "Python"]
+      tags: ["AI", "Electron", "React", "Python"]
     },
     {
       imagePath: PersonalInformationAppPic,

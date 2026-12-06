@@ -11,10 +11,13 @@ import {
 } from "@mui/material";
 import Me from "../Images/aboutMe.webp";
 
-import InstagramIcon from "@mui/icons-material/Instagram";
-import FacebookIcon from "@mui/icons-material/Facebook";
+import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
+import MailOutlineIcon from "@mui/icons-material/MailOutline";
+import FolderOpenOutlinedIcon from "@mui/icons-material/FolderOpenOutlined";
+import SchoolOutlinedIcon from "@mui/icons-material/SchoolOutlined";
+import CodeOutlinedIcon from "@mui/icons-material/CodeOutlined";
 import PersonOutlineIcon from "@mui/icons-material/PersonOutline";
 import BoltOutlinedIcon from "@mui/icons-material/BoltOutlined";
 import WorkOutlineIcon from "@mui/icons-material/WorkOutline";
@@ -27,27 +30,27 @@ import StorageOutlinedIcon from "@mui/icons-material/StorageOutlined";
 
 import { Link as RouterLink } from "react-router";
 import useDocumentTitle from "../hooks/useDocumentTitle";
+import { EMAIL, PROFILE_LINKS } from "../data/profile";
+
+// Shown in the hero. A test checks that it matches the number of project pages,
+// so update it when you add a project.
+const PROJECT_COUNT = 15;
+
+const heroLinks = [
+  { label: "GitHub", url: PROFILE_LINKS.github, Icon: GitHubIcon },
+  { label: "LinkedIn", url: PROFILE_LINKS.linkedin, Icon: LinkedInIcon },
+];
+
+const highlights = [
+  { label: `${PROJECT_COUNT} projects`, Icon: FolderOpenOutlinedIcon },
+  { label: "SAP Mentorship", Icon: SchoolOutlinedIcon },
+  { label: "Accedia internship", Icon: WorkOutlineIcon },
+  { label: "Freelance developer", Icon: CodeOutlinedIcon },
+];
 
 function Main() {
   useDocumentTitle();
 
-  const icons = [
-    {
-      label: "Instagram",
-      iconBut: <InstagramIcon sx={{ fontSize: { xs: 20, sm: 24, md: 27, lg: 30, xl: 34 } }} />,
-      url: "https://www.instagram.com/a.hristov_05/",
-    },
-    {
-      label: "Facebook",
-      iconBut: <FacebookIcon sx={{ fontSize: { xs: 20, sm: 24, md: 27, lg: 30, xl: 34 } }} />,
-      url: "https://www.facebook.com/profile.php?id=100023840763475",
-    },
-    {
-      label: "LinkedIn",
-      iconBut: <LinkedInIcon sx={{ fontSize: { xs: 20, sm: 24, md: 27, lg: 30, xl: 34 } }} />,
-      url: "https://www.linkedin.com/in/alex-hristov-14b00a277/",
-    },
-  ];
   const skillCategories = [
     {
       title: "Frontend Development",
@@ -180,24 +183,31 @@ function Main() {
                 objectPosition: "center",
               }}
               src={Me}
-              alt="Me"
+              alt="Portrait of Alex Hristov"
             />
           </Card>
+          {/* Who I am and why it matters, readable in a few seconds:
+              name, what I build, proof, highlights, then what to do next. */}
           <Box
             sx={{
               display: "flex",
               flexDirection: "column",
-              alignItems: "center",
+              alignItems: { xs: "center", md: "flex-start" },
+              textAlign: { xs: "center", md: "left" },
+              // Full width on phones (so the text wraps instead of overflowing),
+              // at most 520px next to the photo on wider screens.
               width: { xs: "100%", md: "auto" },
-              color: "black",
+              maxWidth: 520,
+              minWidth: 0,
+              color: "rgb(15, 23, 42)",
             }}
           >
             <Typography
               component="h1"
               sx={{
-                fontSize: { xs: 28, sm: 36, md: 44, lg: 52, xl: 56 },
-                fontWeight: 700,
-                textAlign: "center",
+                fontSize: { xs: 32, sm: 40, md: 46, lg: 52 },
+                fontWeight: 800,
+                lineHeight: 1.1,
                 whiteSpace: "nowrap",
               }}
             >
@@ -205,61 +215,136 @@ function Main() {
             </Typography>
             <Typography
               sx={{
-                fontSize: { xs: 16, sm: 18, md: 20, lg: 23, xl: 26 },
-                mt: { xs: 0.5, sm: 1, md: 2 },
-                textAlign: "center",
+                mt: 1,
+                fontSize: { xs: 18, sm: 20, md: 22 },
+                fontWeight: 600,
+                lineHeight: 1.35,
+                color: "rgb(37, 99, 235)",
               }}
             >
-              Software Developer
+              Software developer building AI, web and mobile apps
+            </Typography>
+            <Typography
+              sx={{
+                mt: 1.5,
+                fontSize: { xs: 14, sm: 15, md: 16 },
+                lineHeight: 1.6,
+                color: "rgb(51, 65, 85)",
+              }}
+            >
+              Software Engineering student at Sofia University and three-time national
+              finalist in NOIT, Bulgaria&apos;s National Olympiad in Information
+              Technology.
             </Typography>
             <Box
+              component="ul"
+              aria-label="Highlights"
               sx={{
+                listStyle: "none",
+                p: 0,
+                m: 0,
+                mt: 2,
                 display: "flex",
-                justifyContent: "center",
-                gap: { xs: 1.5, sm: 2, md: 3 },
-                mt: { xs: 1.5, sm: 2, md: 3 },
+                flexWrap: "wrap",
+                justifyContent: { xs: "center", md: "flex-start" },
+                gap: 1,
               }}
             >
-              {icons.map((icon) => (
-                <IconButton
-                  key={icon.url}
-                  component="a"
-                  href={icon.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${icon.label} (opens in a new tab)`}
+              {highlights.map(({ label, Icon }) => (
+                <Box
+                  component="li"
+                  key={label}
                   sx={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 0.75,
+                    px: 1.25,
+                    py: 0.6,
+                    borderRadius: "999px",
                     bgcolor: "rgb(255, 255, 255)",
-                    color: "rgb(25, 118, 210)",
-                    borderRadius: 100,
-                    width: { xs: 40, sm: 44, md: 48, lg: 52 },
-                    height: { xs: 40, sm: 44, md: 48, lg: 52 },
+                    boxShadow: "0 1px 2px rgba(15, 23, 42, 0.08)",
+                    color: "rgb(30, 41, 59)",
+                    fontSize: 13,
+                    fontWeight: 600,
                   }}
                 >
-                  {icon.iconBut}
-                </IconButton>
+                  <Icon sx={{ fontSize: 16, color: "rgb(37, 99, 235)" }} />
+                  {label}
+                </Box>
               ))}
             </Box>
-            <Button
-              component={RouterLink}
-              to="/projects"
-              endIcon={<ArrowForwardIcon />}
-              variant="contained"
+            <Box
               sx={{
-                mt: { xs: 2, sm: 2.5 },
-                mb: { xs: -0.5, sm: -2 },
-                px: 2.5,
-                py: 1.1,
-                borderRadius: "10px",
-                bgcolor: "rgb(37, 99, 235)",
-                color: "white",
-                fontSize: { xs: 13, sm: 14 },
-                fontWeight: 700,
-                "&:hover": { bgcolor: "rgb(29, 78, 216)" },
+                mt: 2.5,
+                display: "flex",
+                flexWrap: "wrap",
+                alignItems: "center",
+                justifyContent: { xs: "center", md: "flex-start" },
+                gap: 1.25,
               }}
             >
-              Explore My Work
-            </Button>
+              <Button
+                component={RouterLink}
+                to="/projects"
+                variant="contained"
+                endIcon={<ArrowForwardIcon />}
+                sx={{
+                  px: 2.5,
+                  py: 1,
+                  borderRadius: "10px",
+                  bgcolor: "rgb(37, 99, 235)",
+                  fontSize: 15,
+                  fontWeight: 700,
+                  textTransform: "none",
+                  "&:hover": { bgcolor: "rgb(29, 78, 216)" },
+                }}
+              >
+                View Projects
+              </Button>
+              <Button
+                component="a"
+                href={`mailto:${EMAIL}`}
+                variant="outlined"
+                startIcon={<MailOutlineIcon />}
+                sx={{
+                  px: 2.5,
+                  py: 1,
+                  borderRadius: "10px",
+                  bgcolor: "rgb(255, 255, 255)",
+                  borderColor: "rgb(37, 99, 235)",
+                  color: "rgb(37, 99, 235)",
+                  fontSize: 15,
+                  fontWeight: 700,
+                  textTransform: "none",
+                  "&:hover": { bgcolor: "rgb(239, 246, 255)", borderColor: "rgb(29, 78, 216)" },
+                }}
+              >
+                Contact Me
+              </Button>
+              {/* Grouped so the two icons wrap to a new line together. */}
+              <Box sx={{ display: "flex", gap: 1.25 }}>
+                {heroLinks.map(({ label, url, Icon }) => (
+                  <IconButton
+                    key={label}
+                    component="a"
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${label} (opens in a new tab)`}
+                    sx={{
+                      width: 44,
+                      height: 44,
+                      bgcolor: "rgb(255, 255, 255)",
+                      color: "rgb(15, 23, 42)",
+                      boxShadow: "0 1px 2px rgba(15, 23, 42, 0.08)",
+                      "&:hover": { bgcolor: "rgb(239, 246, 255)", color: "rgb(37, 99, 235)" },
+                    }}
+                  >
+                    <Icon />
+                  </IconButton>
+                ))}
+              </Box>
+            </Box>
           </Box>
         </Box>
         <Box
@@ -349,11 +434,11 @@ function Main() {
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14, mb: 1, wordBreak: "break-word" }}>
                   <Box component="span" sx={{ fontWeight: 700, color: "rgb(30, 41, 59)", mr: 1 }}>Email</Box>
                   <Link
-                    href="mailto:alexhr05@gmail.com"
+                    href={`mailto:${EMAIL}`}
                     underline="hover"
                     sx={{ color: "rgb(37, 99, 235)", fontWeight: 500 }}
                   >
-                    alexhr05@gmail.com
+                    {EMAIL}
                   </Link>
                 </Typography>
                 <Typography sx={{ color: "rgb(71, 85, 105)", fontSize: 14 }}>
