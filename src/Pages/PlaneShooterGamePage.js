@@ -13,7 +13,7 @@ function PlaneShooterGamePage() {
       title="Plane Shooter Game"
       heroImage={PlaneShooterGameCover}
       heroImageOrientation="portrait"
-      achievement="Grade 10 project - evolved from Multiplayer Car Game"
+      context="Grade 10 project – evolved from Multiplayer Car Game"
       dateRange="June 2022"
       duration="About one to two weeks"
       sourceCodeUrl="https://github.com/alexhr05/Plane-Shooter-Game"

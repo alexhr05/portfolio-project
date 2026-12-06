@@ -13,6 +13,7 @@ import CodeOutlinedIcon from "@mui/icons-material/CodeOutlined";
 import EmojiEventsOutlinedIcon from "@mui/icons-material/EmojiEventsOutlined";
 import CalendarMonthOutlinedIcon from "@mui/icons-material/CalendarMonthOutlined";
 import ScheduleOutlinedIcon from "@mui/icons-material/ScheduleOutlined";
+import InfoOutlinedIcon from "@mui/icons-material/InfoOutlined";
 
 const panelSx = {
   p: { xs: 2, sm: 2.5 },
@@ -33,7 +34,10 @@ function ProjectDetailsLayout({
   screenshots = [],
   dateRange,
   duration,
+  // achievement: awards and competition results only (shown with a trophy).
+  // context: other useful facts, e.g. "School project" (neutral info icon).
   achievement,
+  context,
   liveDemoUrl,
   sourceCodeUrl,
   backTo = "/projects",
@@ -165,7 +169,7 @@ function ProjectDetailsLayout({
             )}
           </Box>
         </Box>
-        {(dateRange || duration || achievement) && (
+        {(dateRange || duration || achievement || context) && (
           <Box
             sx={{
               display: "flex",
@@ -193,6 +197,12 @@ function ProjectDetailsLayout({
               <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
                 <EmojiEventsOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 16 }} />
                 {achievement}
+              </Box>
+            )}
+            {context && (
+              <Box sx={{ display: "flex", alignItems: "center", gap: 0.5 }}>
+                <InfoOutlinedIcon sx={{ color: "rgb(37, 99, 235)", fontSize: 16 }} />
+                {context}
               </Box>
             )}
           </Box>

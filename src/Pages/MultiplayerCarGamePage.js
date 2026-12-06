@@ -14,7 +14,7 @@ function MultiplayerCarGamePage() {
       title="Multiplayer Car Game"
       heroImage={MultiplayerCarGameCover}
       heroImageOrientation="portrait"
-      achievement="School project - end of Grade 10"
+      context="School project – end of Grade 10"
       dateRange="May 2022 - June 2022"
       duration="About two weeks"
       sourceCodeUrl="https://github.com/alexhr05/Multiplayer-Car-Game"
