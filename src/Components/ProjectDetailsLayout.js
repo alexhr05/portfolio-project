@@ -78,15 +78,21 @@ function ProjectDetailsLayout({
               overflow: "hidden",
             }}
           >
+            {/* "landscape": a full-width banner (cropped to fit).
+                "portrait": the whole image, centered and at most 300px wide;
+                also used for logos and small images, whatever their shape.
+                Portrait images are never stretched beyond their real size
+                (width "auto" + maxWidth), so small images stay sharp. */}
             <CardMedia
               component="img"
               image={heroImage}
               alt={`${title} preview`}
               sx={{
-                width:
+                width: heroImageOrientation === "portrait" ? "auto" : "100%",
+                maxWidth:
                   heroImageOrientation === "portrait"
                     ? { xs: "min(100%, 240px)", sm: "min(100%, 300px)" }
-                    : "100%",
+                    : "none",
                 height:
                   heroImageOrientation === "portrait"
                     ? "auto"
@@ -372,12 +378,16 @@ function ProjectDetailsLayout({
                     loading="lazy"
                     sx={{
                       display: "block",
-                      width:
+                      // "auto" width + maxWidth: shown at the image's real size,
+                      // shrunk to fit if it is too big, but never stretched
+                      // (stretching small screenshots makes them blurry).
+                      alignSelf: "center",
+                      width: "auto",
+                      maxWidth:
                         screenshot.orientation === "portrait"
                           ? { xs: "min(100%, 240px)", sm: "min(100%, 300px)" }
                           : "100%",
                       height: "auto",
-                      maxWidth: "100%",
                       objectFit: "contain",
                       borderRadius: "8px",
                       bgcolor: "rgb(241, 245, 249)",
